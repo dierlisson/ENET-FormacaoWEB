@@ -1,0 +1,49 @@
+# Formação Web Full Stack — Escola Nova Era Tech
+
+Repositório com os 15 desafios práticos da Formação Web Full Stack da [Escola Nova Era Tech](https://github.com/Escola-Nova-Era/form-web), desenvolvidos por **Dierlisson Santos Justiniano**.
+
+## Como o repositório está organizado
+
+Cada desafio fica em **uma pasta própria e independente**, com seus arquivos HTML, CSS e imagens. Para ver um desafio, entre na pasta dele e abra o arquivo `index.html` no navegador. Cada pasta tem também um `README.md` explicando o que foi praticado.
+
+```
+ENET-FormacaoWEB/
+├── Desafio 01 - Página Pessoal/
+│   ├── index.html
+│   ├── style.css
+│   ├── README.md
+│   └── img/
+├── Desafio 02 - Lista de Animes/
+└── ...
+```
+
+## Desafios
+
+| Nº | Desafio | Foco | Status |
+|---|---|---|---|
+| 01 | [Página Pessoal](Desafio%2001%20-%20P%C3%A1gina%20Pessoal/) | HTML semântico, imagens e links | ✅ Concluído |
+| 02 | Lista de Animes | Listas, imagens e descrições | ⏳ Pendente |
+| 03 | Formulário | Inputs, rótulos e validação nativa | ⏳ Pendente |
+| 04 | Tabela de Produtos | Tabelas com cabeçalho e corpo | ⏳ Pendente |
+| 05 | Portal de Notícias | Navegação, seções e conteúdo editorial | ⏳ Pendente |
+| 06 | Card de Produto | Box model, tipografia e cores | ⏳ Pendente |
+| 07 | Landing Page | Seções e layout responsivo | ⏳ Pendente |
+| 08 | Instagram Profile | Avatar, estatísticas e grade de fotos | ⏳ Pendente |
+| 09 | Restaurante | Navegação, cardápio e seções | ⏳ Pendente |
+| 10 | Login Page | Pseudoclasses e feedback visual | ⏳ Pendente |
+| 11 | Portfólio | Projetos, habilidades e contato | ⏳ Pendente |
+| 12 | Discord Clone | Barras laterais, canais e chat | ⏳ Pendente |
+| 13 | Blog | Listagem de posts e barra lateral | ⏳ Pendente |
+| 14 | Navbar | Menu responsivo com dropdowns em CSS | ⏳ Pendente |
+| 15 | Página Temática | Identidade visual autoral | ⏳ Pendente |
+
+## Tecnologias
+
+- HTML5 semântico
+- CSS3 (box model, tipografia, cores, seletores, pseudoclasses e layout)
+- Git e GitHub
+
+## Autor
+
+**Dierlisson Santos Justiniano**  
+[LinkedIn](https://www.linkedin.com/in/dierlissonjustiniano/) · [GitHub](https://github.com/dierlisson) · [Site](https://www.dsjdev.com.br/)
