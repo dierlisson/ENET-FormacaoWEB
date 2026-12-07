@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formulário de Cadastro | Dierlisson Justiniano</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="pagina">
+    <section class="cartao" aria-labelledby="titulo-cadastro">
+      <header class="cabecalho">
+        <h1 id="titulo-cadastro">Crie sua conta</h1>
+        <p>Preencha os campos abaixo para se cadastrar. Os campos marcados com <span class="obrigatorio" aria-hidden="true">*</span> são obrigatórios.</p>
+      </header>
+
+      <form id="form-cadastro" class="formulario" action="#" method="post">
+        <fieldset>
+          <legend>Dados pessoais</legend>
+
+          <div class="campo">
+            <label for="nome">Nome completo <span class="obrigatorio" aria-hidden="true">*</span></label>
+            <input type="text" id="nome" name="nome" placeholder="Ex.: Maria da Silva"
+                   autocomplete="name" minlength="3" maxlength="80" required>
+          </div>
+
+          <div class="linha">
+            <div class="campo">
+              <label for="nascimento">Data de nascimento <span class="obrigatorio" aria-hidden="true">*</span></label>
+              <input type="date" id="nascimento" name="nascimento"
+                     min="1900-01-01" max="2012-12-31" autocomplete="bday" required>
+              <small class="dica">Para nascidos até 2012.</small>
+            </div>
+
+            <div class="campo">
+              <label for="telefone">Celular</label>
+              <input type="tel" id="telefone" name="telefone" placeholder="(11) 91234-5678"
+                     autocomplete="tel" pattern="\(?\d{2}\)?\s?9?\d{4}-?\d{4}">
+              <small class="dica">Opcional. Com DDD.</small>
+            </div>
+          </div>
+
+          <fieldset class="grupo-opcoes">
+            <legend>Sexo <span class="obrigatorio" aria-hidden="true">*</span></legend>
+            <div class="opcoes">
+              <label class="opcao">
+                <input type="radio" name="sexo" value="feminino" required> Feminino
+              </label>
+              <label class="opcao">
+                <input type="radio" name="sexo" value="masculino"> Masculino
+              </label>
+              <label class="opcao">
+                <input type="radio" name="sexo" value="nao-informar"> Prefiro não informar
+              </label>
+            </div>
+          </fieldset>
+        </fieldset>
+
+        <fieldset>
+          <legend>Dados de acesso</legend>
+
+          <div class="campo">
+            <label for="email">E-mail <span class="obrigatorio" aria-hidden="true">*</span></label>
+            <input type="email" id="email" name="email" placeholder="voce@exemplo.com"
+                   autocomplete="email" required>
+          </div>
+
+          <div class="campo">
+            <label for="senha">Senha <span class="obrigatorio" aria-hidden="true">*</span></label>
+            <input type="password" id="senha" name="senha" autocomplete="new-password"
+                   minlength="8" pattern="(?=.*\d)(?=.*[A-Za-z]).{8,}"
+                   aria-describedby="dica-senha" required>
+            <small class="dica" id="dica-senha">Mínimo de 8 caracteres, com pelo menos uma letra e um número.</small>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Sobre você</legend>
+
+          <div class="campo">
+            <label for="area">Área de interesse</label>
+            <select id="area" name="area">
+              <option value="">Selecione uma opção</option>
+              <option value="front-end">Front-end</option>
+              <option value="back-end">Back-end</option>
+              <option value="full-stack">Full stack</option>
+              <option value="mobile">Mobile</option>
+            </select>
+          </div>
+
+          <div class="campo">
+            <label for="mensagem">Conte um pouco sobre você</label>
+            <textarea id="mensagem" name="mensagem" rows="4" maxlength="300"
+                      placeholder="Seus objetivos, o que gosta de estudar..."></textarea>
+          </div>
+        </fieldset>
+
+        <div class="aceites">
+          <label class="opcao">
+            <input type="checkbox" name="novidades" value="sim">
+            Quero receber novidades por e-mail
+          </label>
+          <label class="opcao">
+            <input type="checkbox" id="termos" name="termos" value="aceito" required>
+            <span>Li e aceito os <a href="#termos-de-uso">termos de uso</a> e a <a href="#termos-de-uso">política de privacidade</a> <span class="obrigatorio" aria-hidden="true">*</span></span>
+          </label>
+        </div>
+
+        <div class="botoes">
+          <button type="reset" class="botao botao-secundario">Limpar</button>
+          <button type="submit" class="botao">Cadastrar</button>
+        </div>
+      </form>
+
+      <div id="sucesso" class="sucesso" role="status" hidden>
+        <h2>Cadastro realizado! 🎉</h2>
+        <p>Obrigado, <strong id="nome-sucesso">aluno</strong>. Seus dados foram recebidos com sucesso.</p>
+        <p class="dica">Esta é uma página de estudo: nenhuma informação é enviada ou guardada.</p>
+        <button type="button" id="novo-cadastro" class="botao">Fazer novo cadastro</button>
+      </div>
+
+      <details id="termos-de-uso" class="termos">
+        <summary>Termos de uso</summary>
+        <p>Este formulário foi criado apenas para fins de estudo na Formação Web Full Stack. Os dados digitados não saem do seu navegador.</p>
+      </details>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <p>Desafio 03 da Formação Web Full Stack · Feito por <a href="https://www.dsjdev.com.br/" target="_blank" rel="noopener noreferrer">Dierlisson Justiniano</a></p>
+  </footer>
+
+  <script>
+    // Mensagem de sucesso: o navegador só dispara o "submit" se todas as validações HTML passarem.
+    const formulario = document.getElementById("form-cadastro");
+    const sucesso = document.getElementById("sucesso");
+
+    formulario.addEventListener("submit", function (evento) {
+      evento.preventDefault(); // não há servidor: em vez de enviar, mostramos a confirmação
+      const primeiroNome = formulario.nome.value.trim().split(" ")[0];
+      document.getElementById("nome-sucesso").textContent = primeiroNome;
+      formulario.hidden = true;
+      sucesso.hidden = false;
+    });
+
+    document.getElementById("novo-cadastro").addEventListener("click", function () {
+      formulario.reset();
+      sucesso.hidden = true;
+      formulario.hidden = false;
+      formulario.nome.focus();
+    });
+  </script>
+</body>
+</html>
