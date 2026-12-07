@@ -22,7 +22,7 @@ ENET-FormacaoWEB/
 | Nº | Desafio | Foco | Status |
 |---|---|---|---|
 | 01 | [Página Pessoal](Desafio%2001%20-%20P%C3%A1gina%20Pessoal/) | HTML semântico, imagens e links | ✅ Concluído |
-| 02 | Lista de Animes | Listas, imagens e descrições | ⏳ Pendente |
+| 02 | [Lista de Animes](Desafio%2002%20-%20Lista%20de%20Animes/) | Listas, imagens e descrições | ✅ Concluído |
 | 03 | Formulário | Inputs, rótulos e validação nativa | ⏳ Pendente |
 | 04 | Tabela de Produtos | Tabelas com cabeçalho e corpo | ⏳ Pendente |
 | 05 | Portal de Notícias | Navegação, seções e conteúdo editorial | ⏳ Pendente |
