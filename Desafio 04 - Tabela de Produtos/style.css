@@ -1,0 +1,225 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-family: "Segoe UI", Arial, sans-serif;
+  line-height: 1.5;
+  color: #e8e8f0;
+  background: linear-gradient(135deg, #2b1055, #14141f 60%);
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+/* Cabeçalho da página */
+.topo {
+  padding: 40px 16px 8px;
+  text-align: center;
+}
+
+.topo h1 {
+  margin: 0 0 8px;
+  font-size: 2rem;
+  color: #ffffff;
+}
+
+.topo p {
+  margin: 0;
+  color: #a9a9c2;
+}
+
+/* Painel da tabela */
+.pagina {
+  flex: 1;
+  padding: 32px 16px;
+}
+
+.painel {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 28px;
+  border-radius: 16px;
+  background-color: #1f1f2e;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+}
+
+.painel-topo {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.painel-topo h2 {
+  margin: 0;
+  font-size: 1.4rem;
+  color: #ffffff;
+}
+
+.busca input {
+  width: 280px;
+  max-width: 100%;
+  padding: 10px 14px;
+  border: 1px solid #3a3a55;
+  border-radius: 8px;
+  font: inherit;
+  color: #e8e8f0;
+  background-color: #14141f;
+}
+
+.busca input:focus {
+  outline: none;
+  border-color: #9b6bff;
+  box-shadow: 0 0 0 3px rgba(155, 107, 255, 0.3);
+}
+
+/* Tabela */
+.rolagem {
+  overflow-x: auto;
+  border-radius: 10px;
+}
+
+.tabela {
+  width: 100%;
+  min-width: 720px;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+
+.tabela caption {
+  caption-side: bottom;
+  padding-top: 12px;
+  font-size: 0.85rem;
+  text-align: left;
+  color: #8a8aa8;
+}
+
+.tabela th,
+.tabela td {
+  padding: 12px 14px;
+  text-align: left;
+  border-bottom: 1px solid #2e2e44;
+}
+
+.tabela .num {
+  text-align: right;
+  white-space: nowrap;
+}
+
+/* Destaque visual do cabeçalho */
+.tabela thead tr {
+  background: linear-gradient(90deg, #6a3df0, #9b6bff);
+}
+
+.tabela thead th {
+  font-size: 0.8rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: #ffffff;
+}
+
+.tabela tbody th {
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.tabela tbody tr:nth-child(even) {
+  background-color: #25253a;
+}
+
+.tabela tbody tr:hover {
+  background-color: #33334f;
+}
+
+/* Destaques de estoque */
+.tabela tbody tr.estoque-baixo td:nth-child(5) {
+  font-weight: 700;
+  color: #ff8a8a;
+  background-color: rgba(255, 80, 80, 0.15);
+}
+
+.tabela tbody tr.estoque-alto td:nth-child(5) {
+  font-weight: 700;
+  color: #7ee2a0;
+  background-color: rgba(60, 200, 110, 0.15);
+}
+
+/* Linha de totais */
+.tabela tfoot th,
+.tabela tfoot td {
+  font-weight: 700;
+  color: #ffffff;
+  border-top: 2px solid #9b6bff;
+  border-bottom: none;
+  background-color: #2b1f4d;
+}
+
+.sem-resultado {
+  margin: 16px 0 0;
+  text-align: center;
+  color: #a9a9c2;
+}
+
+/* Legenda */
+.legenda {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin: 16px 0 0;
+  padding: 0;
+  list-style: none;
+  font-size: 0.85rem;
+  color: #a9a9c2;
+}
+
+.marca {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  margin-right: 6px;
+  border-radius: 3px;
+  vertical-align: -1px;
+}
+
+.marca-baixo {
+  background-color: #ff8a8a;
+}
+
+.marca-alto {
+  background-color: #7ee2a0;
+}
+
+.rodape {
+  padding: 16px;
+  text-align: center;
+  font-size: 0.85rem;
+  color: #8a8aa8;
+}
+
+@media (max-width: 600px) {
+  .topo h1 {
+    font-size: 1.5rem;
+  }
+
+  .painel {
+    padding: 20px 14px;
+  }
+
+  .busca,
+  .busca input {
+    width: 100%;
+  }
+}

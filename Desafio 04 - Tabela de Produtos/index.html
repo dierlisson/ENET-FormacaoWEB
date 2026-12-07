@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tabela de Produtos | Armazém da Nova Era</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topo">
+    <h1>Estoque do Armazém da Nova Era</h1>
+    <p>Controle de produtos da loja virtual de materiais de construção.</p>
+  </header>
+
+  <main class="pagina">
+    <section class="painel" aria-labelledby="titulo-tabela">
+      <div class="painel-topo">
+        <h2 id="titulo-tabela">📦 Tabela de Produtos</h2>
+        <label class="busca">
+          <span class="sr-only">Pesquisar produto</span>
+          <input type="search" id="busca" placeholder="Pesquisar produto ou categoria">
+        </label>
+      </div>
+
+      <div class="rolagem">
+        <table class="tabela">
+          <caption>Produtos em estoque em 07/12/2026. Preços em reais (R$).</caption>
+
+          <thead>
+            <tr>
+              <th scope="col">ID</th>
+              <th scope="col">Produto</th>
+              <th scope="col">Categoria</th>
+              <th scope="col" class="num">Preço unitário</th>
+              <th scope="col" class="num">Qtd. em estoque</th>
+              <th scope="col" class="num">Valor em estoque</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr>
+              <td>001</td>
+              <th scope="row">🔨 Martelo de Borracha</th>
+              <td>Ferramentas</td>
+              <td class="num">R$ 29,90</td>
+              <td class="num">150</td>
+              <td class="num">R$ 4.485,00</td>
+            </tr>
+            <tr class="estoque-baixo">
+              <td>002</td>
+              <th scope="row">🪚 Serra Circular 7 1/4"</th>
+              <td>Ferramentas</td>
+              <td class="num">R$ 349,00</td>
+              <td class="num">45</td>
+              <td class="num">R$ 15.705,00</td>
+            </tr>
+            <tr>
+              <td>003</td>
+              <th scope="row">🧱 Piso Cerâmico 60x60 (m²)</th>
+              <td>Construção</td>
+              <td class="num">R$ 55,00</td>
+              <td class="num">500</td>
+              <td class="num">R$ 27.500,00</td>
+            </tr>
+            <tr>
+              <td>004</td>
+              <th scope="row">🎨 Tinta Acrílica Branca 18 L</th>
+              <td>Acabamento</td>
+              <td class="num">R$ 210,00</td>
+              <td class="num">80</td>
+              <td class="num">R$ 16.800,00</td>
+            </tr>
+            <tr class="estoque-alto">
+              <td>005</td>
+              <th scope="row">🔩 Parafusos Variados (1.000 un.)</th>
+              <td>Fixação</td>
+              <td class="num">R$ 45,00</td>
+              <td class="num">1.200</td>
+              <td class="num">R$ 54.000,00</td>
+            </tr>
+            <tr>
+              <td>006</td>
+              <th scope="row">🧰 Caixa de Ferramentas Pro</th>
+              <td>Ferramentas</td>
+              <td class="num">R$ 180,00</td>
+              <td class="num">60</td>
+              <td class="num">R$ 10.800,00</td>
+            </tr>
+            <tr>
+              <td>007</td>
+              <th scope="row">💡 Lâmpada LED E27 10 W</th>
+              <td>Elétrica</td>
+              <td class="num">R$ 12,50</td>
+              <td class="num">950</td>
+              <td class="num">R$ 11.875,00</td>
+            </tr>
+            <tr class="estoque-baixo">
+              <td>008</td>
+              <th scope="row">📶 Interruptor Inteligente Wi-Fi</th>
+              <td>Domótica</td>
+              <td class="num">R$ 79,90</td>
+              <td class="num">30</td>
+              <td class="num">R$ 2.397,00</td>
+            </tr>
+            <tr>
+              <td>009</td>
+              <th scope="row">🖌️ Pincel Profissional 2"</th>
+              <td>Acabamento</td>
+              <td class="num">R$ 15,90</td>
+              <td class="num">200</td>
+              <td class="num">R$ 3.180,00</td>
+            </tr>
+            <tr>
+              <td>010</td>
+              <th scope="row">🏗️ Cimento CP II 50 kg</th>
+              <td>Construção</td>
+              <td class="num">R$ 38,90</td>
+              <td class="num">320</td>
+              <td class="num">R$ 12.448,00</td>
+            </tr>
+          </tbody>
+
+          <tfoot>
+            <tr>
+              <th scope="row" colspan="4">Total: 10 produtos</th>
+              <td class="num">3.535</td>
+              <td class="num">R$ 159.190,00</td>
+            </tr>
+          </tfoot>
+        </table>
+      </div>
+
+      <p class="sem-resultado" id="sem-resultado" hidden>Nenhum produto encontrado.</p>
+
+      <ul class="legenda" aria-label="Legenda">
+        <li><span class="marca marca-baixo"></span> Estoque baixo (menos de 50)</li>
+        <li><span class="marca marca-alto"></span> Estoque alto (1.000 ou mais)</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <p>Escola Nova Era Tech · Desafio 04 · Tabela de Produtos · Dierlisson Santos Justiniano</p>
+  </footer>
+
+  <script>
+    // Filtra as linhas do corpo da tabela pelo texto digitado na busca
+    const busca = document.getElementById('busca');
+    const linhas = document.querySelectorAll('.tabela tbody tr');
+    const semResultado = document.getElementById('sem-resultado');
+
+    // Remove acentos e deixa em minúsculas: "Lâmpada" vira "lampada"
+    const normalizar = (texto) =>
+      texto.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+
+    busca.addEventListener('input', () => {
+      const termo = normalizar(busca.value.trim());
+      let visiveis = 0;
+
+      linhas.forEach((linha) => {
+        const combina = normalizar(linha.textContent).includes(termo);
+        linha.hidden = !combina;
+        if (combina) visiveis++;
+      });
+
+      semResultado.hidden = visiveis > 0;
+    });
+  </script>
+</body>
+</html>

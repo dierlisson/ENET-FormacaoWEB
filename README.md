@@ -24,7 +24,7 @@ ENET-FormacaoWEB/
 | 01 | [Página Pessoal](Desafio%2001%20-%20P%C3%A1gina%20Pessoal/) | HTML semântico, imagens e links | ✅ Concluído |
 | 02 | [Lista de Animes](Desafio%2002%20-%20Lista%20de%20Animes/) | Listas, imagens e descrições | ✅ Concluído |
 | 03 | [Formulário](Desafio%2003%20-%20Formul%C3%A1rio/) | Inputs, rótulos e validação nativa | ✅ Concluído |
-| 04 | Tabela de Produtos | Tabelas com cabeçalho e corpo | ⏳ Pendente |
+| 04 | [Tabela de Produtos](Desafio%2004%20-%20Tabela%20de%20Produtos/) | Tabelas com cabeçalho, corpo e rodapé | ✅ Concluído |
 | 05 | Portal de Notícias | Navegação, seções e conteúdo editorial | ⏳ Pendente |
 | 06 | Card de Produto | Box model, tipografia e cores | ⏳ Pendente |
 | 07 | Landing Page | Seções e layout responsivo | ⏳ Pendente |
