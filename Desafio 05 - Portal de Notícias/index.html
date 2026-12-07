@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portal Nova Era | Notícias de tecnologia e carreira</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="topo">
+  <header class="topo">
+    <div class="marca">
+      <h1><a href="#topo">📰 Portal Nova Era</a></h1>
+      <p>Tecnologia, carreira e educação para quem está começando na programação.</p>
+    </div>
+    <p class="data"><time datetime="2026-12-07">Segunda-feira, 7 de dezembro de 2026</time></p>
+
+    <nav class="menu" aria-label="Seções do portal">
+      <ul>
+        <li><a href="#destaque">Destaque</a></li>
+        <li><a href="#tecnologia">Tecnologia</a></li>
+        <li><a href="#carreira">Carreira</a></li>
+        <li><a href="#educacao">Educação</a></li>
+        <li><a href="#eventos">Eventos</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="layout">
+    <main class="conteudo">
+
+      <!-- Notícia principal -->
+      <section id="destaque" class="secao" aria-labelledby="titulo-destaque">
+        <h2 id="titulo-destaque" class="sr-only">Destaque</h2>
+
+        <article id="noticia-destaque" class="noticia principal">
+          <img src="img/destaque.svg" alt="Ilustração de um foguete sobre fundo roxo e azul, com o texto Formação Web">
+          <div class="corpo">
+            <p class="categoria">Educação</p>
+            <h3>Turma da Formação Web Full Stack começa a reta final dos 15 desafios práticos</h3>
+            <p class="meta">Por Redação · <time datetime="2026-12-07T09:00">07/12/2026, 9h</time></p>
+            <p>Depois de páginas pessoais, listas, formulários e tabelas, os alunos chegam ao portal de notícias: o primeiro desafio que junta tudo o que foi visto em uma página completa.</p>
+            <a class="leia-mais" href="#materia-destaque">Leia mais <span class="sr-only">sobre a reta final dos 15 desafios</span></a>
+
+            <div id="materia-destaque" class="completa">
+              <p>O portal de notícias exige cabeçalho, menu de navegação, notícias com imagens e links "Leia mais". A ideia é praticar a organização de uma página inteira com tags semânticas como <code>header</code>, <code>nav</code>, <code>main</code>, <code>section</code>, <code>article</code>, <code>aside</code> e <code>footer</code>.</p>
+              <p>Nos próximos módulos, o foco passa para o CSS: cards, landing pages, layouts com barras laterais e menus responsivos.</p>
+              <a class="fechar" href="#noticia-destaque">Fechar matéria ↑</a>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- Tecnologia -->
+      <section id="tecnologia" class="secao" aria-labelledby="titulo-tecnologia">
+        <h2 id="titulo-tecnologia" class="titulo-secao">💻 Tecnologia</h2>
+
+        <div class="grade">
+          <article id="noticia-ia" class="noticia">
+            <img src="img/ia-estudos.svg" alt="Ilustração de um robô sobre fundo verde, com o texto IA nos estudos">
+            <div class="corpo">
+              <p class="categoria">Tecnologia</p>
+              <h3>Assistentes de IA viram parceiros de estudo, mas não substituem a prática</h3>
+              <p class="meta"><time datetime="2026-12-06">06/12/2026</time></p>
+              <p>Usar a IA para tirar dúvidas e revisar código acelera o aprendizado, desde que o aluno escreva e entenda cada linha.</p>
+              <a class="leia-mais" href="#materia-ia">Leia mais <span class="sr-only">sobre IA nos estudos</span></a>
+
+              <div id="materia-ia" class="completa">
+                <p>Uma boa rotina é tentar resolver sozinho primeiro, pedir uma explicação quando travar e depois reescrever a solução com as próprias palavras. Assim a ferramenta ajuda sem tirar o treino.</p>
+                <a class="fechar" href="#noticia-ia">Fechar matéria ↑</a>
+              </div>
+            </div>
+          </article>
+
+          <article id="noticia-navegadores" class="noticia">
+            <img src="img/navegadores.svg" alt="Ilustração de um globo sobre fundo laranja, com o texto Navegadores">
+            <div class="corpo">
+              <p class="categoria">Tecnologia</p>
+              <h3>DevTools: o painel do navegador que todo iniciante deveria abrir</h3>
+              <p class="meta"><time datetime="2026-12-05">05/12/2026</time></p>
+              <p>Com a tecla F12 dá para inspecionar o HTML, testar estilos ao vivo e simular a tela de um celular.</p>
+              <a class="leia-mais" href="#materia-navegadores">Leia mais <span class="sr-only">sobre o DevTools</span></a>
+
+              <div id="materia-navegadores" class="completa">
+                <p>Na aba Elements você vê a árvore de tags da página; na aba Console aparecem os erros de JavaScript; e o modo dispositivo mostra como o layout se comporta em telas pequenas.</p>
+                <a class="fechar" href="#noticia-navegadores">Fechar matéria ↑</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Carreira -->
+      <section id="carreira" class="secao" aria-labelledby="titulo-carreira">
+        <h2 id="titulo-carreira" class="titulo-secao">💼 Carreira</h2>
+
+        <div class="grade">
+          <article id="noticia-vagas" class="noticia">
+            <img src="img/vagas.svg" alt="Ilustração de uma maleta sobre fundo roxo, com o texto Vagas júnior">
+            <div class="corpo">
+              <p class="categoria">Carreira</p>
+              <h3>O que os recrutadores olham primeiro no perfil de um desenvolvedor júnior</h3>
+              <p class="meta"><time datetime="2026-12-04">04/12/2026</time></p>
+              <p>Projetos publicados, um README claro e commits frequentes contam tanto quanto a lista de tecnologias no currículo.</p>
+              <a class="leia-mais" href="#materia-vagas">Leia mais <span class="sr-only">sobre o perfil do desenvolvedor júnior</span></a>
+
+              <div id="materia-vagas" class="completa">
+                <p>Mostrar o caminho também ajuda: explicar no README o que foi praticado e como testar o projeto mostra organização e facilita a vida de quem avalia.</p>
+                <a class="fechar" href="#noticia-vagas">Fechar matéria ↑</a>
+              </div>
+            </div>
+          </article>
+
+          <article id="noticia-portfolio" class="noticia">
+            <img src="img/portfolio.svg" alt="Ilustração de pastas sobre fundo rosa e azul, com o texto Portfólio">
+            <div class="corpo">
+              <p class="categoria">Carreira</p>
+              <h3>Portfólio no GitHub: pequenos projetos completos valem mais que um grande inacabado</h3>
+              <p class="meta"><time datetime="2026-12-03">03/12/2026</time></p>
+              <p>Separar cada projeto em uma pasta, com nome claro e instruções, deixa o repositório fácil de navegar.</p>
+              <a class="leia-mais" href="#materia-portfolio">Leia mais <span class="sr-only">sobre portfólio no GitHub</span></a>
+
+              <div id="materia-portfolio" class="completa">
+                <p>Mensagens de commit objetivas, como "feat: portal de notícias com HTML semântico", contam a história do projeto e mostram a evolução de quem estuda.</p>
+                <a class="fechar" href="#noticia-portfolio">Fechar matéria ↑</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Educação -->
+      <section id="educacao" class="secao" aria-labelledby="titulo-educacao">
+        <h2 id="titulo-educacao" class="titulo-secao">📚 Educação</h2>
+
+        <article id="noticia-acessibilidade" class="noticia horizontal">
+          <img src="img/acessibilidade.svg" alt="Ilustração do símbolo de acessibilidade sobre fundo azul-escuro, com o texto Acessibilidade">
+          <div class="corpo">
+            <p class="categoria">Educação</p>
+            <h3>Texto alternativo nas imagens: um detalhe que faz a página funcionar para todos</h3>
+            <p class="meta"><time datetime="2026-12-02">02/12/2026</time></p>
+            <p>O atributo <code>alt</code> descreve a imagem para leitores de tela e aparece quando o arquivo não carrega.</p>
+            <a class="leia-mais" href="#materia-acessibilidade">Leia mais <span class="sr-only">sobre texto alternativo</span></a>
+
+            <div id="materia-acessibilidade" class="completa">
+              <p>Um bom <code>alt</code> diz o que a imagem mostra e por que ela importa no contexto. Imagens só decorativas podem usar <code>alt=""</code> para serem ignoradas pelos leitores de tela.</p>
+              <a class="fechar" href="#noticia-acessibilidade">Fechar matéria ↑</a>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- Eventos -->
+      <section id="eventos" class="secao" aria-labelledby="titulo-eventos">
+        <h2 id="titulo-eventos" class="titulo-secao">🏆 Eventos</h2>
+
+        <article id="noticia-hackathon" class="noticia horizontal">
+          <img src="img/hackathon.svg" alt="Ilustração de um troféu sobre fundo vermelho e rosa, com o texto Hackathon">
+          <div class="corpo">
+            <p class="categoria">Eventos</p>
+            <h3>Hackathon online da turma desafia alunos a criar uma página temática em 48 horas</h3>
+            <p class="meta"><time datetime="2026-12-01">01/12/2026</time></p>
+            <p>As equipes terão liberdade para escolher o tema e serão avaliadas por organização do código, criatividade e acessibilidade.</p>
+            <a class="leia-mais" href="#materia-hackathon">Leia mais <span class="sr-only">sobre o hackathon</span></a>
+
+            <div id="materia-hackathon" class="completa">
+              <p>O regulamento pede apenas HTML e CSS, publicação no GitHub e um README explicando como testar o projeto.</p>
+              <a class="fechar" href="#noticia-hackathon">Fechar matéria ↑</a>
+            </div>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <!-- Barra lateral -->
+    <aside class="lateral" aria-label="Barra lateral">
+      <section class="bloco">
+        <h2>🔥 Mais lidas</h2>
+        <ol class="mais-lidas">
+          <li><a href="#noticia-destaque">Reta final dos 15 desafios práticos</a></li>
+          <li><a href="#noticia-vagas">O que os recrutadores olham primeiro</a></li>
+          <li><a href="#noticia-navegadores">DevTools para iniciantes</a></li>
+          <li><a href="#noticia-ia">IA como parceira de estudo</a></li>
+        </ol>
+      </section>
+
+      <section class="bloco">
+        <h2>🏷️ Categorias</h2>
+        <ul class="categorias">
+          <li><a href="#tecnologia">Tecnologia <span>2</span></a></li>
+          <li><a href="#carreira">Carreira <span>2</span></a></li>
+          <li><a href="#educacao">Educação <span>2</span></a></li>
+          <li><a href="#eventos">Eventos <span>1</span></a></li>
+        </ul>
+      </section>
+
+      <section class="bloco">
+        <h2>ℹ️ Sobre o portal</h2>
+        <p>Projeto de estudo do Desafio 05 da Formação Web Full Stack da <a href="https://github.com/Escola-Nova-Era/form-web" target="_blank" rel="noopener noreferrer">Escola Nova Era Tech</a>.</p>
+      </section>
+    </aside>
+  </div>
+
+  <footer class="rodape">
+    <p>As notícias desta página são fictícias e foram criadas para fins de estudo.</p>
+    <p>Desenvolvido por <a href="https://www.dsjdev.com.br/" target="_blank" rel="noopener noreferrer">Dierlisson Santos Justiniano</a> · <a href="#topo">Voltar ao topo ↑</a></p>
+  </footer>
+</body>
+</html>
