@@ -146,3 +146,12 @@ details iframe {
     justify-content: center;
   }
 }
+
+.link-trailer {
+  margin: 8px 0 0;
+  font-size: 0.85rem;
+}
+
+.link-trailer a {
+  color: #7597de;
+}
