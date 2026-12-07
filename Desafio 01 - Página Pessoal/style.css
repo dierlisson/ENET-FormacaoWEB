@@ -1,0 +1,66 @@
+/* Parte opcional do desafio: cores e organização visual simples */
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  line-height: 1.6;
+  color: #1f2a37;
+  background-color: #f4f6f9;
+}
+
+a { color: #1e5aa8; }
+a:hover { color: #0f3d78; }
+
+.topo {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  padding: 16px 24px;
+  background-color: #12243d;
+}
+
+.logo { margin: 0; font-size: 1.4rem; font-weight: 700; color: #ffffff; }
+.logo span { color: #f2b544; }
+
+.topo ul { display: flex; flex-wrap: wrap; gap: 16px; margin: 0; padding: 0; list-style: none; }
+.topo a { color: #ffffff; text-decoration: none; }
+.topo a:hover { color: #f2b544; }
+
+main { max-width: 880px; margin: 0 auto; padding: 24px; }
+
+section {
+  margin-bottom: 24px;
+  padding: 24px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(18, 36, 61, 0.08);
+}
+
+h2 { margin-top: 0; color: #12243d; border-bottom: 3px solid #f2b544; display: inline-block; }
+
+.apresentacao { display: flex; flex-wrap: wrap; align-items: center; gap: 24px; }
+.apresentacao img { border-radius: 50%; border: 4px solid #f2b544; max-width: 100%; height: auto; }
+.apresentacao h1 { margin: 0; font-size: 2rem; color: #12243d; }
+.saudacao, .cargo, .local { margin: 4px 0; }
+.cargo { font-weight: 600; color: #1e5aa8; }
+.local { color: #5b6675; }
+
+.projetos { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; padding: 0; list-style: none; }
+.projetos li { padding: 16px; border: 1px solid #dde3ea; border-radius: 8px; }
+.projetos h3 { margin: 0 0 8px; }
+
+.redes { display: flex; flex-wrap: wrap; gap: 12px; padding: 0; list-style: none; }
+.redes a {
+  display: inline-block;
+  padding: 8px 16px;
+  color: #ffffff;
+  background-color: #1e5aa8;
+  border-radius: 999px;
+  text-decoration: none;
+}
+.redes a:hover { background-color: #12243d; }
+
+.rodape { padding: 16px; text-align: center; color: #ffffff; background-color: #12243d; font-size: 0.9rem; }
