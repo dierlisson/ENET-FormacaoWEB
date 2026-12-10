@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Trilha Dev: o planner de estudos para quem está aprendendo programação.">
+  <title>Trilha Dev | Planner de estudos para devs iniciantes</title>
+
+  <!-- Fontes: Poppins para títulos e Inter para textos -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== Cabeçalho com navegação ===== -->
+  <header class="cabecalho">
+    <div class="container cabecalho-conteudo">
+      <a href="#inicio" class="logo" aria-label="Trilha Dev, voltar ao início">
+        <span class="logo-icone" aria-hidden="true">&lt;/&gt;</span> Trilha Dev
+      </a>
+
+      <nav aria-label="Navegação principal">
+        <ul class="menu">
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#beneficios">Benefícios</a></li>
+          <li><a href="#como-funciona">Como funciona</a></li>
+          <li><a href="#comecar" class="botao botao-pequeno">Começar grátis</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===== Hero ===== -->
+    <section class="hero" id="inicio">
+      <div class="container hero-conteudo">
+        <div class="hero-texto">
+          <p class="etiqueta">Novo · Planner de estudos</p>
+          <h1>Organize sua jornada na programação, <span class="destaque">um passo por dia</span>.</h1>
+          <p class="hero-descricao">
+            O Trilha Dev monta um plano de estudos sob medida, lembra você das metas
+            e mostra sua evolução semana a semana. Menos ansiedade, mais código.
+          </p>
+          <div class="hero-acoes">
+            <a href="#comecar" class="botao">Criar minha trilha</a>
+            <a href="#como-funciona" class="botao botao-contorno">Ver como funciona</a>
+          </div>
+          <ul class="hero-numeros" aria-label="Números do Trilha Dev">
+            <li><strong>12 mil</strong> estudantes</li>
+            <li><strong>48</strong> trilhas prontas</li>
+            <li><strong>4,9</strong> de avaliação</li>
+          </ul>
+        </div>
+
+        <figure class="hero-imagem">
+          <img src="img/hero.svg" alt="Tela do aplicativo Trilha Dev com metas da semana e gráfico de progresso" width="520" height="420">
+        </figure>
+      </div>
+    </section>
+
+    <!-- ===== Sobre ===== -->
+    <section class="secao" id="sobre">
+      <div class="container sobre-conteudo">
+        <figure class="sobre-imagem">
+          <img src="img/sobre.svg" alt="Pessoa estudando no notebook com uma xícara de café ao lado" width="460" height="380">
+        </figure>
+
+        <div class="sobre-texto">
+          <p class="etiqueta">Sobre o projeto</p>
+          <h2>Feito por quem também está aprendendo</h2>
+          <p>
+            Quem começa na programação costuma se perder entre cursos, vídeos e tutoriais.
+            O Trilha Dev nasceu para resolver isso: ele transforma seus objetivos em pequenas
+            tarefas diárias, na ordem certa, para você estudar com foco e sem pular etapas.
+          </p>
+          <p>
+            Você escolhe a área (front-end, back-end ou full stack), informa quantas horas
+            tem por semana, e o app organiza o resto. Se a semana apertar, ele reorganiza
+            o plano sem culpa.
+          </p>
+          <ul class="lista-check">
+            <li>Trilhas de HTML, CSS, JavaScript, Git e mais</li>
+            <li>Funciona no celular e no computador</li>
+            <li>Plano gratuito para sempre</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Benefícios ===== -->
+    <section class="secao secao-clara" id="beneficios">
+      <div class="container">
+        <header class="secao-titulo">
+          <p class="etiqueta">Benefícios</p>
+          <h2>Tudo o que você precisa para manter o ritmo</h2>
+          <p>Recursos pensados para quem estuda sozinho e quer evoluir de forma constante.</p>
+        </header>
+
+        <div class="beneficios">
+          <article class="beneficio">
+            <span class="beneficio-icone" aria-hidden="true">🗺️</span>
+            <h3>Trilha personalizada</h3>
+            <p>Um roteiro de estudos montado de acordo com seu objetivo e com o tempo que você tem.</p>
+          </article>
+
+          <article class="beneficio">
+            <span class="beneficio-icone" aria-hidden="true">⏰</span>
+            <h3>Lembretes gentis</h3>
+            <p>Notificações no horário que você escolher, sem encher o celular de alertas.</p>
+          </article>
+
+          <article class="beneficio">
+            <span class="beneficio-icone" aria-hidden="true">📈</span>
+            <h3>Progresso visível</h3>
+            <p>Gráficos semanais e sequência de dias estudados para você ver o quanto já avançou.</p>
+          </article>
+
+          <article class="beneficio">
+            <span class="beneficio-icone" aria-hidden="true">🧩</span>
+            <h3>Desafios práticos</h3>
+            <p>Projetos curtos ao fim de cada etapa para fixar o conteúdo colocando a mão no código.</p>
+          </article>
+
+          <article class="beneficio">
+            <span class="beneficio-icone" aria-hidden="true">🍅</span>
+            <h3>Modo foco</h3>
+            <p>Timer no estilo Pomodoro integrado às tarefas, com pausas programadas.</p>
+          </article>
+
+          <article class="beneficio">
+            <span class="beneficio-icone" aria-hidden="true">🤝</span>
+            <h3>Comunidade</h3>
+            <p>Grupos de estudo por trilha para tirar dúvidas e trocar experiências.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Como funciona ===== -->
+    <section class="secao" id="como-funciona">
+      <div class="container">
+        <header class="secao-titulo">
+          <p class="etiqueta">Como funciona</p>
+          <h2>Comece a estudar em três passos</h2>
+        </header>
+
+        <ol class="passos">
+          <li class="passo">
+            <span class="passo-numero">1</span>
+            <h3>Conte seu objetivo</h3>
+            <p>Escolha a área que quer aprender e seu nível atual.</p>
+          </li>
+          <li class="passo">
+            <span class="passo-numero">2</span>
+            <h3>Defina seu tempo</h3>
+            <p>Informe os dias e as horas disponíveis na semana.</p>
+          </li>
+          <li class="passo">
+            <span class="passo-numero">3</span>
+            <h3>Siga a trilha</h3>
+            <p>Receba as tarefas do dia e acompanhe sua evolução.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== CTA ===== -->
+    <section class="cta" id="comecar">
+      <div class="container cta-conteudo">
+        <h2>Pronto para dar o primeiro passo?</h2>
+        <p>Crie sua trilha em menos de dois minutos. Não precisa de cartão de crédito.</p>
+        <a href="#inicio" class="botao botao-claro">Quero começar agora</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== Rodapé ===== -->
+  <footer class="rodape">
+    <div class="container rodape-conteudo">
+      <div class="rodape-marca">
+        <a href="#inicio" class="logo logo-claro">
+          <span class="logo-icone" aria-hidden="true">&lt;/&gt;</span> Trilha Dev
+        </a>
+        <p>Planner de estudos para quem está começando na programação.</p>
+      </div>
+
+      <nav class="rodape-links" aria-label="Links do rodapé">
+        <h3>Navegação</h3>
+        <ul>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#beneficios">Benefícios</a></li>
+          <li><a href="#como-funciona">Como funciona</a></li>
+          <li><a href="#comecar">Começar</a></li>
+        </ul>
+      </nav>
+
+      <div class="rodape-links">
+        <h3>Autor</h3>
+        <ul>
+          <li><a href="https://github.com/dierlisson" target="_blank" rel="noopener">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/dierlissonjustiniano/" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://www.dsjdev.com.br/" target="_blank" rel="noopener">Site</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <p class="rodape-copy">
+      Projeto fictício criado por Dierlisson Santos Justiniano para o Desafio 07 da Formação Web Full Stack (Escola Nova Era Tech).
+    </p>
+  </footer>
+
+</body>
+</html>
