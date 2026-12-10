@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Quintal Nova Era: restaurante fictício de comida brasileira caseira.">
+  <title>Quintal Nova Era | Cozinha brasileira caseira</title>
+
+  <!-- Fontes: Playfair Display para títulos e Lato para textos -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== Menu fixo ===== -->
+  <header class="cabecalho">
+    <div class="container cabecalho-conteudo">
+      <a href="#inicio" class="logo" aria-label="Quintal Nova Era, voltar ao início">
+        Quintal <span>Nova Era</span>
+      </a>
+
+      <nav aria-label="Navegação principal">
+        <ul class="menu">
+          <li><a href="#cardapio">Cardápio</a></li>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#galeria">Galeria</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===== Banner principal (imagem de fundo no CSS) ===== -->
+    <section class="banner" id="inicio">
+      <div class="container banner-conteudo">
+        <p class="banner-chamada">Cozinha brasileira caseira</p>
+        <h1>Comida de quintal, feita com calma e servida com carinho</h1>
+        <p class="banner-texto">Pratos do dia a dia preparados no fogão a lenha, com ingredientes frescos e o tempero de casa.</p>
+        <div class="banner-botoes">
+          <a href="#cardapio" class="botao">Ver cardápio</a>
+          <a href="#contato" class="botao botao-contorno">Fazer reserva</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Cardápio ===== -->
+    <section class="secao" id="cardapio">
+      <div class="container">
+        <header class="secao-titulo">
+          <p class="secao-chamada">O que servimos</p>
+          <h2>Cardápio</h2>
+        </header>
+
+        <div class="cardapio">
+          <article class="cardapio-grupo">
+            <h3>Entradas</h3>
+            <ul class="cardapio-lista">
+              <li class="prato">
+                <div class="prato-linha"><span class="prato-nome">Pastel de feira</span><span class="prato-preco">R$ 18,00</span></div>
+                <p class="prato-descricao">Quatro pastéis de carne e queijo, com vinagrete da casa.</p>
+              </li>
+              <li class="prato">
+                <div class="prato-linha"><span class="prato-nome">Bolinho de mandioca</span><span class="prato-preco">R$ 22,00</span></div>
+                <p class="prato-descricao">Recheado com carne seca e servido com molho de pimenta suave.</p>
+              </li>
+              <li class="prato">
+                <div class="prato-linha"><span class="prato-nome">Caldo de feijão</span><span class="prato-preco">R$ 15,00</span></div>
+                <p class="prato-descricao">Com bacon crocante, cebolinha e torradinhas.</p>
+              </li>
+            </ul>
+          </article>
+
+          <article class="cardapio-grupo">
+            <h3>Pratos principais</h3>
+            <ul class="cardapio-lista">
+              <li class="prato">
+                <div class="prato-linha"><span class="prato-nome">Feijoada do quintal <span class="selo">Sábado</span></span><span class="prato-preco">R$ 49,00</span></div>
+                <p class="prato-descricao">Arroz, couve refogada, farofa, torresmo e laranja.</p>
+              </li>
+              <li class="prato">
+                <div class="prato-linha"><span class="prato-nome">Moqueca de peixe</span><span class="prato-preco">R$ 58,00</span></div>
+                <p class="prato-descricao">Peixe branco no leite de coco e dendê, com pirão e arroz.</p>
+              </li>
+              <li class="prato">
+                <div class="prato-linha"><span class="prato-nome">Frango caipira</span><span class="prato-preco">R$ 42,00</span></div>
+                <p class="prato-descricao">Cozido com quiabo, servido com angu e arroz branco.</p>
+              </li>
+              <li class="prato">
+                <div class="prato-linha"><span class="prato-nome">Escondidinho de legumes <span class="selo selo-verde">Vegetariano</span></span><span class="prato-preco">R$ 38,00</span></div>
+                <p class="prato-descricao">Purê de mandioca com legumes da horta gratinados.</p>
+              </li>
+            </ul>
+          </article>
+
+          <article class="cardapio-grupo">
+            <h3>Sobremesas e bebidas</h3>
+            <ul class="cardapio-lista">
+              <li class="prato">
+                <div class="prato-linha"><span class="prato-nome">Pudim de leite</span><span class="prato-preco">R$ 14,00</span></div>
+                <p class="prato-descricao">Receita da vó, com calda de caramelo.</p>
+              </li>
+              <li class="prato">
+                <div class="prato-linha"><span class="prato-nome">Doce de leite com queijo</span><span class="prato-preco">R$ 16,00</span></div>
+                <p class="prato-descricao">Doce de leite caseiro e fatias de queijo minas.</p>
+              </li>
+              <li class="prato">
+                <div class="prato-linha"><span class="prato-nome">Café coado + pão de queijo</span><span class="prato-preco">R$ 12,00</span></div>
+                <p class="prato-descricao">Café passado na hora e três pães de queijo quentinhos.</p>
+              </li>
+              <li class="prato">
+                <div class="prato-linha"><span class="prato-nome">Suco natural</span><span class="prato-preco">R$ 10,00</span></div>
+                <p class="prato-descricao">Laranja, maracujá, abacaxi com hortelã ou limão.</p>
+              </li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Sobre ===== -->
+    <section class="secao secao-clara" id="sobre">
+      <div class="container sobre">
+        <img src="img/sobre.svg" alt="Cozinheira mexendo uma panela no fogão a lenha" class="sobre-imagem" width="480" height="380">
+
+        <div class="sobre-texto">
+          <p class="secao-chamada">Nossa história</p>
+          <h2>Sobre o Quintal</h2>
+          <p>O Quintal Nova Era nasceu da ideia de servir a comida que a gente come em casa: arroz soltinho, feijão temperado, carne cozida devagar e um café passado na hora para fechar a refeição.</p>
+          <p>A cozinha usa fogão a lenha, legumes de pequenos produtores da região e receitas de família. O salão é simples e acolhedor, com mesas de madeira e luz amarelada, para comer sem pressa.</p>
+
+          <ul class="sobre-destaques">
+            <li><strong>Fogão a lenha</strong> em todos os pratos principais</li>
+            <li><strong>Ingredientes frescos</strong> de produtores locais</li>
+            <li><strong>Ambiente familiar</strong>, com espaço para crianças</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Galeria ===== -->
+    <section class="secao" id="galeria">
+      <div class="container">
+        <header class="secao-titulo">
+          <p class="secao-chamada">Um pouco da casa</p>
+          <h2>Galeria</h2>
+        </header>
+
+        <div class="galeria">
+          <figure class="galeria-item">
+            <img src="img/galeria-feijoada.svg" alt="Panela de barro com feijoada, arroz, couve e laranja" width="400" height="300">
+            <figcaption>Feijoada de sábado</figcaption>
+          </figure>
+          <figure class="galeria-item">
+            <img src="img/galeria-moqueca.svg" alt="Moqueca de peixe com pimentões e coentro" width="400" height="300">
+            <figcaption>Moqueca de peixe</figcaption>
+          </figure>
+          <figure class="galeria-item">
+            <img src="img/galeria-salao.svg" alt="Salão do restaurante com mesas de madeira e luminárias" width="400" height="300">
+            <figcaption>Nosso salão</figcaption>
+          </figure>
+          <figure class="galeria-item">
+            <img src="img/galeria-sobremesa.svg" alt="Pudim de leite com calda de caramelo" width="400" height="300">
+            <figcaption>Pudim da vó</figcaption>
+          </figure>
+          <figure class="galeria-item">
+            <img src="img/galeria-horta.svg" alt="Cesta com legumes e verduras frescos" width="400" height="300">
+            <figcaption>Legumes da horta</figcaption>
+          </figure>
+          <figure class="galeria-item">
+            <img src="img/galeria-cafe.svg" alt="Xícara de café com pão de queijo" width="400" height="300">
+            <figcaption>Café da tarde</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Contato (imagem de fundo no CSS) ===== -->
+    <section class="secao contato" id="contato">
+      <div class="container">
+        <header class="secao-titulo">
+          <p class="secao-chamada">Venha nos visitar</p>
+          <h2>Contato e reservas</h2>
+        </header>
+
+        <div class="contato-cards">
+          <div class="contato-card">
+            <h3>Endereço</h3>
+            <address>
+              Rua das Mangueiras, 120<br>
+              Bairro Jardim, São Paulo, SP
+            </address>
+          </div>
+          <div class="contato-card">
+            <h3>Horários</h3>
+            <p>Terça a sexta: 11h30 às 15h<br>Sábado e domingo: 11h às 17h<br>Segunda: fechado</p>
+          </div>
+          <div class="contato-card">
+            <h3>Reservas</h3>
+            <p>Telefone: <a href="tel:+5511900000000">(11) 90000-0000</a><br>
+              E-mail: <a href="mailto:reservas@quintalnovaera.com.br">reservas@quintalnovaera.com.br</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== Rodapé ===== -->
+  <footer class="rodape">
+    <div class="container rodape-conteudo">
+      <p class="logo">Quintal <span>Nova Era</span></p>
+      <p>Restaurante fictício criado para o Desafio 09 da Formação Web Full Stack (Escola Nova Era Tech).</p>
+      <p>Desenvolvido por <a href="https://www.dsjdev.com.br/" target="_blank" rel="noopener">Dierlisson Santos Justiniano</a> · 2026</p>
+    </div>
+  </footer>
+
+</body>
+</html>

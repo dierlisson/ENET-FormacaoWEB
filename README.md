@@ -29,7 +29,7 @@ ENET-FormacaoWEB/
 | 06 | [Card de Produto](Desafio%2006%20-%20Card%20de%20Produto/) | Box model, tipografia e cores | ✅ Concluído |
 | 07 | [Landing Page](Desafio%2007%20-%20Landing%20Page/) | Seções e layout responsivo | ✅ Concluído |
 | 08 | [Instagram Profile](Desafio%2008%20-%20Instagram%20Profile/) | Avatar, estatísticas e grade de fotos | ✅ Concluído |
-| 09 | Restaurante | Navegação, cardápio e seções | ⏳ Pendente |
+| 09 | [Restaurante](Desafio%2009%20-%20Restaurante/) | Imagens de fundo, cardápio e seções | ✅ Concluído |
 | 10 | Login Page | Pseudoclasses e feedback visual | ⏳ Pendente |
 | 11 | Portfólio | Projetos, habilidades e contato | ⏳ Pendente |
 | 12 | Discord Clone | Barras laterais, canais e chat | ⏳ Pendente |
