@@ -26,7 +26,7 @@ ENET-FormacaoWEB/
 | 03 | [Formulário](Desafio%2003%20-%20Formul%C3%A1rio/) | Inputs, rótulos e validação nativa | ✅ Concluído |
 | 04 | [Tabela de Produtos](Desafio%2004%20-%20Tabela%20de%20Produtos/) | Tabelas com cabeçalho, corpo e rodapé | ✅ Concluído |
 | 05 | [Portal de Notícias](Desafio%2005%20-%20Portal%20de%20Not%C3%ADcias/) | Navegação, seções e conteúdo editorial | ✅ Concluído |
-| 06 | Card de Produto | Box model, tipografia e cores | ⏳ Pendente |
+| 06 | [Card de Produto](Desafio%2006%20-%20Card%20de%20Produto/) | Box model, tipografia e cores | ✅ Concluído |
 | 07 | Landing Page | Seções e layout responsivo | ⏳ Pendente |
 | 08 | Instagram Profile | Avatar, estatísticas e grade de fotos | ⏳ Pendente |
 | 09 | Restaurante | Navegação, cardápio e seções | ⏳ Pendente |
