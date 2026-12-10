@@ -1,0 +1,407 @@
+/* ===== Base ===== */
+:root {
+  --texto: #262626;
+  --texto-suave: #737373;
+  --borda: #dbdbdb;
+  --fundo: #fafafa;
+  --branco: #ffffff;
+  --azul: #0095f6;
+  --azul-escuro: #1877f2;
+  --cinza-botao: #efefef;
+  --gradiente: linear-gradient(45deg, #feda75, #fa7e1e, #d62976, #962fbf, #4f5bd5);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  font-size: 15px;
+  line-height: 1.4;
+  color: var(--texto);
+  background: var(--fundo);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* ===== Barra superior ===== */
+.barra-topo {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: var(--branco);
+  border-bottom: 1px solid var(--borda);
+}
+
+.barra-conteudo {
+  max-width: 935px;
+  margin: 0 auto;
+  padding: 12px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.marca {
+  font-size: 1.6rem;
+  font-weight: 700;
+  font-style: italic;
+  background: var(--gradiente);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.usuario-topo {
+  font-weight: 600;
+}
+
+/* ===== Página ===== */
+.pagina {
+  max-width: 935px;
+  margin: 0 auto;
+  padding: 30px 20px 0;
+}
+
+/* ===== Perfil (foto + informações) ===== */
+.perfil {
+  display: flex;
+  align-items: flex-start;
+  gap: 60px;
+  padding: 0 40px 44px;
+}
+
+.perfil-foto {
+  flex-shrink: 0;
+  padding: 4px;               /* espaço para o anel colorido */
+  border-radius: 50%;
+  background: var(--gradiente);
+}
+
+.perfil-foto img {
+  display: block;
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  border: 4px solid var(--branco);
+  object-fit: cover;
+}
+
+.perfil-info {
+  flex: 1;
+}
+
+.perfil-linha {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 20px;
+  margin-bottom: 20px;
+}
+
+.perfil-usuario {
+  margin: 0;
+  font-size: 1.4rem;
+  font-weight: 400;
+}
+
+.perfil-botoes {
+  display: flex;
+  gap: 8px;
+}
+
+/* ===== Botões ===== */
+.botao {
+  padding: 7px 16px;
+  border: none;
+  border-radius: 8px;
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--texto);
+  background: var(--cinza-botao);
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.botao:hover {
+  background: #dbdbdb;
+}
+
+.botao-seguir {
+  color: var(--branco);
+  background: var(--azul);
+}
+
+.botao-seguir:hover {
+  background: var(--azul-escuro);
+}
+
+.botao:focus-visible,
+.post:focus-visible,
+.perfil-redes a:focus-visible {
+  outline: 3px solid var(--azul);
+  outline-offset: 2px;
+}
+
+/* ===== Números ===== */
+.perfil-numeros {
+  display: flex;
+  gap: 40px;
+  margin: 0 0 20px;
+  padding: 0;
+  list-style: none;
+}
+
+.perfil-numeros strong {
+  font-weight: 600;
+}
+
+/* ===== Bio ===== */
+.perfil-bio p {
+  margin: 0 0 2px;
+}
+
+.perfil-nome {
+  font-weight: 600;
+}
+
+.perfil-categoria {
+  display: block;
+  margin-bottom: 4px;
+  color: var(--texto-suave);
+}
+
+.perfil-link {
+  display: inline-block;
+  margin-top: 4px;
+  font-weight: 600;
+  color: #00376b;
+}
+
+.perfil-link:hover {
+  text-decoration: underline;
+}
+
+/* ===== Ícones sociais ===== */
+.perfil-redes {
+  display: flex;
+  gap: 12px;
+  margin: 14px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.perfil-redes a {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: var(--cinza-botao);
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.perfil-redes a:hover {
+  transform: translateY(-2px);
+  background: #e0e0e0;
+}
+
+.perfil-redes svg {
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: var(--texto);
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* ===== Destaques ===== */
+.destaques {
+  display: flex;
+  gap: 32px;
+  padding: 0 40px 44px;
+  overflow-x: auto;           /* rola na horizontal em telas pequenas */
+}
+
+.destaque {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.destaque-bolha {
+  display: grid;
+  place-items: center;
+  width: 77px;
+  height: 77px;
+  border-radius: 50%;
+  border: 1px solid var(--borda);
+  box-shadow: inset 0 0 0 3px var(--branco);
+  background: var(--cinza-botao);
+  font-size: 1.8rem;
+}
+
+/* ===== Abas ===== */
+.abas {
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+  border-top: 1px solid var(--borda);
+}
+
+.aba {
+  padding: 16px 0;
+  margin-top: -1px;            /* a borda da aba ativa fica sobre a linha */
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--texto-suave);
+}
+
+.aba-ativa {
+  color: var(--texto);
+  border-top: 1px solid var(--texto);
+}
+
+/* ===== Grid de imagens ===== */
+.grade {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 4px;
+}
+
+.post {
+  position: relative;
+  display: block;
+  aspect-ratio: 1 / 1;          /* cada foto é quadrada */
+  overflow: hidden;
+  background: var(--cinza-botao);
+}
+
+.post img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+/* Camada escura com curtidas e comentários, aparece no hover */
+.post-info {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 28px;
+  font-weight: 700;
+  font-size: 1.05rem;
+  color: var(--branco);
+  background: rgba(0, 0, 0, 0.4);
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+
+.post:hover img,
+.post:focus-visible img {
+  transform: scale(1.05);
+}
+
+.post:hover .post-info,
+.post:focus-visible .post-info {
+  opacity: 1;
+}
+
+/* ===== Rodapé ===== */
+.rodape {
+  padding: 32px 20px;
+  text-align: center;
+  font-size: 0.8rem;
+  color: var(--texto-suave);
+}
+
+/* ===== Responsivo ===== */
+@media (max-width: 735px) {
+  .pagina {
+    padding: 16px 0 0;
+  }
+
+  .perfil {
+    gap: 24px;
+    padding: 0 16px 24px;
+  }
+
+  .perfil-foto img {
+    width: 86px;
+    height: 86px;
+    border-width: 3px;
+  }
+
+  .perfil-numeros {
+    gap: 18px;
+    font-size: 0.9rem;
+  }
+
+  .destaques {
+    gap: 16px;
+    padding: 0 16px 24px;
+  }
+
+  .destaque-bolha {
+    width: 60px;
+    height: 60px;
+    font-size: 1.4rem;
+  }
+
+  .abas {
+    gap: 0;
+    justify-content: space-around;
+  }
+
+  .grade {
+    gap: 2px;
+  }
+
+  .post-info {
+    gap: 14px;
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .perfil {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .perfil-linha,
+  .perfil-numeros,
+  .perfil-redes {
+    justify-content: center;
+  }
+
+  .perfil-botoes {
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+  }
+}

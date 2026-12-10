@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Perfil social inspirado no Instagram, feito no Desafio 08 da Formação Web Full Stack.">
+  <title>@dsj.dev | Perfil Social</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Barra superior -->
+  <header class="barra-topo">
+    <div class="barra-conteudo">
+      <span class="marca">fotogrid</span>
+      <span class="usuario-topo">dsj.dev</span>
+    </div>
+  </header>
+
+  <main class="pagina">
+    <!-- Cabeçalho do perfil: foto + informações -->
+    <section class="perfil" aria-label="Informações do perfil">
+      <div class="perfil-foto">
+        <img src="img/perfil.png" alt="Foto de perfil de Dierlisson Santos Justiniano" width="150" height="150">
+      </div>
+
+      <div class="perfil-info">
+        <div class="perfil-linha">
+          <h1 class="perfil-usuario">dsj.dev</h1>
+          <div class="perfil-botoes">
+            <button type="button" class="botao botao-seguir">Seguir</button>
+            <button type="button" class="botao">Mensagem</button>
+            <a class="botao" href="https://www.dsjdev.com.br/" target="_blank" rel="noopener noreferrer">Ver site</a>
+          </div>
+        </div>
+
+        <ul class="perfil-numeros">
+          <li><strong>9</strong> publicações</li>
+          <li><strong>1.248</strong> seguidores</li>
+          <li><strong>312</strong> seguindo</li>
+        </ul>
+
+        <div class="perfil-bio">
+          <p class="perfil-nome">Dierlisson Santos Justiniano</p>
+          <span class="perfil-categoria">Desenvolvedor de software</span>
+          <p>📱 Android nativo · Kotlin · Jetpack Compose</p>
+          <p>🌐 Aprendendo Web Full Stack na Escola Nova Era Tech</p>
+          <p>🧁 Criador do Custeria · 📍 São Mateus, ES</p>
+          <a class="perfil-link" href="https://www.dsjdev.com.br/" target="_blank" rel="noopener noreferrer">dsjdev.com.br</a>
+        </div>
+
+        <!-- Ícones sociais (SVG desenhados à mão, sem logos de marcas) -->
+        <ul class="perfil-redes" aria-label="Redes sociais">
+          <li>
+            <a href="https://www.linkedin.com/in/dierlissonjustiniano/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/dierlisson" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 8l-4 4 4 4M16 8l4 4-4 4M14 5l-4 14"/></svg>
+            </a>
+          </li>
+          <li>
+            <a href="https://www.dsjdev.com.br/" target="_blank" rel="noopener noreferrer" aria-label="Site pessoal">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Destaques (stories fixados) -->
+    <section class="destaques" aria-label="Destaques">
+      <div class="destaque"><span class="destaque-bolha">📱</span><span>Apps</span></div>
+      <div class="destaque"><span class="destaque-bolha">💻</span><span>ENET</span></div>
+      <div class="destaque"><span class="destaque-bolha">🏖️</span><span>Praia</span></div>
+      <div class="destaque"><span class="destaque-bolha">☕</span><span>Padarias</span></div>
+      <div class="destaque"><span class="destaque-bolha">📚</span><span>Leituras</span></div>
+      <div class="destaque"><span class="destaque-bolha">🎧</span><span>Música</span></div>
+    </section>
+
+    <!-- Abas -->
+    <nav class="abas" aria-label="Seções do perfil">
+      <span class="aba aba-ativa">▦ Publicações</span>
+      <span class="aba">▶ Vídeos</span>
+      <span class="aba">◎ Marcados</span>
+    </nav>
+
+    <!-- Grid de imagens -->
+    <section class="grade" aria-label="Publicações">
+        <a class="post" href="img/formacao.svg" target="_blank" title="Desafio 08 de 15">
+          <img src="img/formacao.svg" alt="Capelo de formatura: Formação Web Full Stack" loading="lazy">
+          <div class="post-info">
+            <span>&#9829; 312</span>
+            <span>&#128172; 41</span>
+          </div>
+        </a>
+        <a class="post" href="img/custeria.svg" target="_blank" title="Custeria na Google Play">
+          <img src="img/custeria.svg" alt="Aplicativo Custeria aberto em um celular" loading="lazy">
+          <div class="post-info">
+            <span>&#9829; 528</span>
+            <span>&#128172; 87</span>
+          </div>
+        </a>
+        <a class="post" href="img/codigo.svg" target="_blank" title="Kotlin + Compose">
+          <img src="img/codigo.svg" alt="Editor de código com Kotlin e Jetpack Compose" loading="lazy">
+          <div class="post-info">
+            <span>&#9829; 276</span>
+            <span>&#128172; 19</span>
+          </div>
+        </a>
+        <a class="post" href="img/praia.svg" target="_blank" title="Dia de praia no ES">
+          <img src="img/praia.svg" alt="Praia ensolarada com coqueiro e mar" loading="lazy">
+          <div class="post-info">
+            <span>&#9829; 441</span>
+            <span>&#128172; 33</span>
+          </div>
+        </a>
+        <a class="post" href="img/cafe.svg" target="_blank" title="Café da tarde">
+          <img src="img/cafe.svg" alt="Xícara de café fumegante em uma padaria" loading="lazy">
+          <div class="post-info">
+            <span>&#9829; 389</span>
+            <span>&#128172; 52</span>
+          </div>
+        </a>
+        <a class="post" href="img/leitura.svg" target="_blank" title="Mitologia antes de dormir">
+          <img src="img/leitura.svg" alt="Livro aberto sob o céu noturno" loading="lazy">
+          <div class="post-info">
+            <span>&#9829; 207</span>
+            <span>&#128172; 24</span>
+          </div>
+        </a>
+        <a class="post" href="img/academia.svg" target="_blank" title="Treino em dia">
+          <img src="img/academia.svg" alt="Haltere representando atividade física" loading="lazy">
+          <div class="post-info">
+            <span>&#9829; 198</span>
+            <span>&#128172; 12</span>
+          </div>
+        </a>
+        <a class="post" href="img/musica.svg" target="_blank" title="Playlist pra programar">
+          <img src="img/musica.svg" alt="Disco de vinil e nota musical" loading="lazy">
+          <div class="post-info">
+            <span>&#9829; 264</span>
+            <span>&#128172; 38</span>
+          </div>
+        </a>
+        <a class="post" href="img/quiz.svg" target="_blank" title="Quiz de revista antiga">
+          <img src="img/quiz.svg" alt="Revista antiga aberta em uma página de quiz" loading="lazy">
+          <div class="post-info">
+            <span>&#9829; 173</span>
+            <span>&#128172; 29</span>
+          </div>
+        </a>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <p>Perfil fictício inspirado no Instagram · Desafio 08 da Formação Web Full Stack (Escola Nova Era Tech)</p>
+  </footer>
+</body>
+</html>
