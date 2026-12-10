@@ -1,0 +1,379 @@
+/* ===== Variáveis: cores, fontes e medidas ===== */
+:root {
+  --roxo: #5b3df5;
+  --roxo-escuro: #4327d6;
+  --roxo-claro: #eeeaff;
+  --verde: #1f9d6b;
+  --vermelho: #d93c4a;
+  --texto: #1f2233;
+  --texto-suave: #6b6f85;
+  --borda: #d9dbe6;
+  --fundo: #f4f5fb;
+  --branco: #ffffff;
+
+  --fonte-titulo: "Poppins", "Segoe UI", Arial, sans-serif;
+  --fonte-texto: "Inter", "Segoe UI", Arial, sans-serif;
+
+  --raio: 18px;
+  --raio-campo: 12px;
+  --sombra: 0 24px 60px rgba(31, 34, 51, 0.14);
+  --transicao: 0.2s ease;
+}
+
+/* ===== Base ===== */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: var(--fonte-texto);
+  color: var(--texto);
+  background:
+    radial-gradient(circle at 10% 10%, #e3ddff 0, transparent 40%),
+    radial-gradient(circle at 90% 90%, #d8f3e9 0, transparent 40%),
+    var(--fundo);
+
+  /* Alinhamento centralizado com Flexbox */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+h1, h2 {
+  font-family: var(--fonte-titulo);
+  line-height: 1.2;
+  margin: 0;
+}
+
+/* ===== Tela: painel + cartão lado a lado ===== */
+.tela {
+  width: 100%;
+  max-width: 920px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background: var(--branco);
+  border-radius: var(--raio);
+  box-shadow: var(--sombra);
+  overflow: hidden; /* deixa o painel com os cantos arredondados também */
+}
+
+/* ===== Painel de boas-vindas ===== */
+.painel {
+  padding: 48px 40px;
+  color: var(--branco);
+  background: linear-gradient(150deg, var(--roxo) 0%, #7c4dff 55%, #2bb489 130%);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 18px;
+}
+
+.painel h2 {
+  font-size: 1.8rem;
+}
+
+.painel p {
+  margin: 0;
+  opacity: 0.9;
+  line-height: 1.6;
+}
+
+.destaques {
+  list-style: none;
+  padding: 0;
+  margin: 8px 0 0;
+  display: grid;
+  gap: 10px;
+}
+
+.destaques li {
+  padding: 10px 14px;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: var(--raio-campo);
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.destaques li::before {
+  content: "✓ ";
+  font-weight: 600;
+}
+
+.logo {
+  margin: 0;
+  font-family: var(--fonte-titulo);
+  font-size: 1.4rem;
+  font-weight: 700;
+}
+
+.logo span {
+  color: #b9f5dd;
+}
+
+/* ===== Cartão de login ===== */
+.cartao {
+  padding: 48px 40px;
+}
+
+.logo-cartao {
+  display: none; /* aparece só no celular, quando o painel some */
+  color: var(--roxo);
+  margin-bottom: 20px;
+}
+
+.logo-cartao span {
+  color: var(--verde);
+}
+
+.cartao h1 {
+  font-size: 1.7rem;
+}
+
+.subtitulo {
+  margin: 8px 0 28px;
+  color: var(--texto-suave);
+}
+
+/* ===== Formulário ===== */
+.formulario {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.campo label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+/* Caixa que agrupa ícone + input + botão do olho */
+.entrada {
+  position: relative;
+}
+
+.icone {
+  position: absolute;
+  left: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: var(--texto-suave);
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  pointer-events: none;
+  transition: stroke var(--transicao);
+}
+
+.entrada input {
+  width: 100%;
+  padding: 14px 46px 14px 44px; /* espaço para os ícones dos dois lados */
+  font: inherit;
+  color: var(--texto);
+  background: var(--fundo);
+  border: 2px solid var(--borda);
+  border-radius: var(--raio-campo);
+  outline: none;
+  transition: border-color var(--transicao), box-shadow var(--transicao), background var(--transicao);
+}
+
+.entrada input::placeholder {
+  color: #a3a6b8;
+}
+
+/* Pseudoclasses: hover, foco, válido e inválido */
+.entrada input:hover {
+  border-color: #b7b3e8;
+}
+
+.entrada input:focus {
+  background: var(--branco);
+  border-color: var(--roxo);
+  box-shadow: 0 0 0 4px var(--roxo-claro);
+}
+
+.entrada:focus-within .icone {
+  stroke: var(--roxo);
+}
+
+/* :user-invalid só marca o erro depois que a pessoa mexeu no campo */
+.entrada input:user-invalid {
+  border-color: var(--vermelho);
+  box-shadow: 0 0 0 4px #fde4e7;
+}
+
+.entrada:has(input:user-invalid) .icone {
+  stroke: var(--vermelho);
+}
+
+.entrada input:not(:placeholder-shown):valid {
+  border-color: var(--verde);
+}
+
+/* Dica que aparece só quando o campo está inválido */
+.dica {
+  display: none;
+  margin-top: 6px;
+  font-size: 0.8rem;
+  color: var(--vermelho);
+}
+
+.campo:has(input:user-invalid) .dica {
+  display: block;
+}
+
+/* Botão de mostrar/ocultar senha */
+.mostrar-senha {
+  position: absolute;
+  right: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  border: none;
+  border-radius: 8px;
+  background: transparent;
+  cursor: pointer;
+  transition: background var(--transicao);
+}
+
+.mostrar-senha svg {
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: var(--texto-suave);
+  stroke-width: 1.8;
+}
+
+.mostrar-senha:hover {
+  background: var(--roxo-claro);
+}
+
+.mostrar-senha[aria-pressed="true"] svg {
+  stroke: var(--roxo);
+}
+
+/* Lembrar de mim + esqueci a senha */
+.opcoes {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  font-size: 0.9rem;
+}
+
+.lembrar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  color: var(--texto-suave);
+}
+
+.lembrar input {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--roxo);
+  cursor: pointer;
+}
+
+.link {
+  color: var(--roxo);
+  font-weight: 600;
+  text-decoration: none;
+  transition: color var(--transicao);
+}
+
+.link:hover,
+.link:focus-visible {
+  color: var(--roxo-escuro);
+  text-decoration: underline;
+}
+
+/* Botão Entrar */
+.botao {
+  padding: 14px;
+  font: inherit;
+  font-weight: 600;
+  font-size: 1rem;
+  color: var(--branco);
+  background: var(--roxo);
+  border: none;
+  border-radius: var(--raio-campo);
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(91, 61, 245, 0.3);
+  transition: background var(--transicao), transform var(--transicao), box-shadow var(--transicao);
+}
+
+.botao:hover {
+  background: var(--roxo-escuro);
+  transform: translateY(-2px);
+  box-shadow: 0 12px 26px rgba(91, 61, 245, 0.38);
+}
+
+.botao:active {
+  transform: translateY(0);
+}
+
+.botao:focus-visible,
+.mostrar-senha:focus-visible {
+  outline: 3px solid var(--roxo-claro);
+  outline-offset: 2px;
+}
+
+.mensagem {
+  margin: 0;
+  min-height: 1.2em;
+  text-align: center;
+  font-size: 0.9rem;
+  color: var(--verde);
+  font-weight: 500;
+}
+
+.rodape-cartao {
+  margin: 20px 0 0;
+  text-align: center;
+  color: var(--texto-suave);
+  font-size: 0.9rem;
+}
+
+/* ===== Responsivo ===== */
+@media (max-width: 760px) {
+  .tela {
+    grid-template-columns: 1fr;
+    max-width: 440px;
+  }
+
+  .painel {
+    display: none; /* no celular fica só o cartão */
+  }
+
+  .logo-cartao {
+    display: block;
+  }
+
+  .cartao {
+    padding: 36px 24px;
+  }
+}
+
+@media (max-width: 380px) {
+  body {
+    padding: 12px;
+  }
+
+  .opcoes {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Tela de login do Trilha Dev, app fictício de planner de estudos.">
+  <title>Entrar | Trilha Dev</title>
+
+  <!-- Fonte: Poppins nos títulos e Inter nos textos (as mesmas do Desafio 07) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="tela">
+
+    <!-- ===== Painel de boas-vindas (some no celular) ===== -->
+    <section class="painel" aria-hidden="true">
+      <p class="logo">Trilha <span>Dev</span></p>
+      <h2>Seu plano de estudos, um passo de cada vez.</h2>
+      <p>Organize metas, acompanhe o progresso e não perca a sequência de estudos.</p>
+
+      <ul class="destaques">
+        <li>Metas semanais</li>
+        <li>Revisões programadas</li>
+        <li>Progresso em gráficos</li>
+      </ul>
+    </section>
+
+    <!-- ===== Cartão de login ===== -->
+    <section class="cartao" aria-labelledby="titulo-login">
+      <p class="logo logo-cartao">Trilha <span>Dev</span></p>
+
+      <h1 id="titulo-login">Bem-vindo de volta</h1>
+      <p class="subtitulo">Entre com seu e-mail e senha para continuar.</p>
+
+      <form class="formulario" id="form-login" action="#" method="post">
+
+        <!-- E-mail -->
+        <div class="campo">
+          <label for="email">E-mail</label>
+          <div class="entrada">
+            <svg class="icone" viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="3" y="5" width="18" height="14" rx="2"></rect>
+              <path d="M3 7l9 6 9-6"></path>
+            </svg>
+            <input type="email" id="email" name="email" placeholder="voce@exemplo.com"
+                   autocomplete="email" required>
+          </div>
+          <small class="dica">Digite um e-mail válido, como nome@dominio.com</small>
+        </div>
+
+        <!-- Senha -->
+        <div class="campo">
+          <label for="senha">Senha</label>
+          <div class="entrada">
+            <svg class="icone" viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="4" y="11" width="16" height="10" rx="2"></rect>
+              <path d="M8 11V7a4 4 0 0 1 8 0v4"></path>
+            </svg>
+            <input type="password" id="senha" name="senha" placeholder="Sua senha"
+                   autocomplete="current-password" minlength="6" required>
+            <button type="button" class="mostrar-senha" id="mostrar-senha"
+                    aria-label="Mostrar senha" aria-pressed="false">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"></path>
+                <circle cx="12" cy="12" r="3"></circle>
+              </svg>
+            </button>
+          </div>
+          <small class="dica">A senha precisa ter pelo menos 6 caracteres</small>
+        </div>
+
+        <!-- Lembrar e esqueci a senha -->
+        <div class="opcoes">
+          <label class="lembrar">
+            <input type="checkbox" name="lembrar">
+            Lembrar de mim
+          </label>
+          <a href="#" class="link">Esqueci minha senha</a>
+        </div>
+
+        <button type="submit" class="botao">Entrar</button>
+
+        <p class="mensagem" id="mensagem" role="status"></p>
+      </form>
+
+      <p class="rodape-cartao">
+        Ainda não tem conta? <a href="#" class="link">Criar conta grátis</a>
+      </p>
+    </section>
+
+  </main>
+
+  <!-- Script curto: mostrar/ocultar senha e mensagem de demonstração (nada é enviado) -->
+  <script>
+    const campoSenha = document.getElementById("senha");
+    const botaoOlho = document.getElementById("mostrar-senha");
+    const formulario = document.getElementById("form-login");
+    const mensagem = document.getElementById("mensagem");
+
+    botaoOlho.addEventListener("click", function () {
+      const escondida = campoSenha.type === "password";
+      campoSenha.type = escondida ? "text" : "password";
+      botaoOlho.setAttribute("aria-pressed", escondida);
+      botaoOlho.setAttribute("aria-label", escondida ? "Ocultar senha" : "Mostrar senha");
+    });
+
+    formulario.addEventListener("submit", function (evento) {
+      evento.preventDefault(); /* página de estudo: não envia para nenhum servidor */
+      mensagem.textContent = "Tudo certo! Este é só um exemplo, nenhum dado foi enviado.";
+    });
+  </script>
+
+</body>
+</html>
