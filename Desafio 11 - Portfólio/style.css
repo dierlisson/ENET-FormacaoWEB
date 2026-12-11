@@ -1,0 +1,148 @@
+/* ===== Variáveis (tema claro por padrão, escuro automático) ===== */
+:root {
+  --fundo: #f7f8fc;
+  --fundo-alt: #eceffa;
+  --superficie: #ffffff;
+  --texto: #1c2033;
+  --texto-suave: #5a6078;
+  --borda: #dde1f0;
+  --destaque: #5b5bd6;
+  --destaque-escuro: #4343b8;
+  --sobre-destaque: #ffffff;
+  --sombra: 0 6px 20px rgba(28, 32, 51, 0.08);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --fundo: #0f1220;
+    --fundo-alt: #151930;
+    --superficie: #1b2040;
+    --texto: #eceffd;
+    --texto-suave: #a5acc9;
+    --borda: #2b3260;
+    --destaque: #8c8cff;
+    --destaque-escuro: #a9a9ff;
+    --sobre-destaque: #0f1220;
+    --sombra: 0 6px 20px rgba(0, 0, 0, 0.4);
+  }
+}
+
+/* ===== Base ===== */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; scroll-padding-top: 72px; }
+body {
+  font-family: "Segoe UI", system-ui, Arial, sans-serif;
+  background: var(--fundo);
+  color: var(--texto);
+  line-height: 1.6;
+}
+ul { list-style: none; }
+a { color: var(--destaque); }
+.container { width: min(1000px, 92%); margin: 0 auto; }
+
+/* ===== Topo ===== */
+.topo {
+  position: sticky; top: 0; z-index: 10;
+  background: var(--superficie);
+  border-bottom: 1px solid var(--borda);
+}
+.topo-conteudo { display: flex; justify-content: space-between; align-items: center; min-height: 64px; gap: 12px; flex-wrap: wrap; }
+.logo { font-weight: 800; font-size: 1.3rem; color: var(--texto); text-decoration: none; }
+.logo span { color: var(--destaque); }
+.menu { display: flex; gap: 6px; flex-wrap: wrap; }
+.menu-link {
+  display: block; padding: 8px 14px; border-radius: 8px;
+  color: var(--texto-suave); text-decoration: none; font-weight: 600;
+  transition: background 0.2s, color 0.2s;
+}
+.menu-link:hover, .menu-link:focus-visible { background: var(--fundo-alt); color: var(--destaque); }
+
+/* ===== Home ===== */
+.home { padding: 72px 0; background: linear-gradient(135deg, var(--fundo-alt), var(--fundo)); }
+.home-conteudo { display: flex; align-items: center; justify-content: space-between; gap: 40px; }
+.saudacao { color: var(--destaque); font-weight: 700; }
+.home h1 { font-size: 2.6rem; line-height: 1.15; margin: 6px 0; animation: subir 0.7s ease both; }
+.cargo { font-size: 1.3rem; font-weight: 600; color: var(--texto-suave); }
+.resumo { margin: 16px 0 24px; max-width: 520px; color: var(--texto-suave); text-align: justify; hyphens: auto; }
+.acoes { display: flex; gap: 12px; flex-wrap: wrap; }
+.foto {
+  width: 260px; height: 260px; border-radius: 50%; object-fit: cover;
+  border: 6px solid var(--destaque); box-shadow: var(--sombra);
+  animation: subir 0.9s ease both;
+}
+
+@keyframes subir {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ===== Botões (classe reutilizável) ===== */
+.botao {
+  display: inline-block; padding: 12px 22px; border-radius: 10px;
+  font-weight: 700; text-decoration: none; border: 2px solid var(--destaque);
+  transition: transform 0.2s, background 0.2s, color 0.2s;
+}
+.botao:hover, .botao:focus-visible { transform: translateY(-3px); }
+.botao-primario { background: var(--destaque); color: var(--sobre-destaque); }
+.botao-primario:hover { background: var(--destaque-escuro); border-color: var(--destaque-escuro); }
+.botao-secundario { background: transparent; color: var(--destaque); }
+.botao-secundario:hover { background: var(--destaque); color: var(--sobre-destaque); }
+
+/* ===== Seções ===== */
+.secao { padding: 72px 0; }
+.secao-alt { background: var(--fundo-alt); }
+.titulo-secao { font-size: 1.9rem; margin-bottom: 28px; }
+.titulo-secao::after {
+  content: ""; display: block; width: 56px; height: 4px; margin-top: 8px;
+  background: var(--destaque); border-radius: 2px;
+}
+
+/* ===== Sobre ===== */
+.sobre-grade { display: grid; grid-template-columns: 1.4fr 1fr; gap: 40px; }
+.sobre-texto p { margin-bottom: 14px; color: var(--texto-suave); text-align: justify; hyphens: auto; }
+.sobre-texto strong { color: var(--texto); }
+.habilidades h3 { margin-bottom: 12px; }
+.tags { display: flex; flex-wrap: wrap; gap: 8px; }
+.tag {
+  padding: 4px 12px; border-radius: 999px; font-size: 0.85rem; font-weight: 600;
+  background: var(--superficie); border: 1px solid var(--borda); color: var(--texto-suave);
+  transition: background 0.2s, color 0.2s, border-color 0.2s;
+}
+.tag:hover { background: var(--destaque); border-color: var(--destaque); color: var(--sobre-destaque); }
+
+/* ===== Projetos ===== */
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 24px; }
+.card {
+  display: flex; flex-direction: column; gap: 12px; padding: 24px;
+  background: var(--superficie); border: 1px solid var(--borda); border-radius: 14px;
+  box-shadow: var(--sombra); transition: transform 0.25s, border-color 0.25s;
+}
+.card:hover { transform: translateY(-6px); border-color: var(--destaque); }
+.card p { color: var(--texto-suave); flex: 1; text-align: justify; hyphens: auto; }
+.card-destaque { border-color: var(--destaque); }
+.card-link { font-weight: 700; text-decoration: none; }
+.card-link:hover { text-decoration: underline; }
+
+/* ===== Contato ===== */
+.contato { text-align: center; }
+.contato .titulo-secao::after { margin-left: auto; margin-right: auto; }
+.contato p { color: var(--texto-suave); }
+.contato-lista { display: flex; justify-content: center; gap: 14px; flex-wrap: wrap; margin-top: 24px; }
+
+/* ===== Rodapé ===== */
+.rodape { padding: 24px 4%; text-align: center; font-size: 0.9rem; color: var(--texto-suave); border-top: 1px solid var(--borda); }
+
+/* ===== Responsivo ===== */
+@media (max-width: 800px) {
+  .home-conteudo { flex-direction: column-reverse; text-align: center; }
+  .resumo { margin-left: auto; margin-right: auto; }
+  .acoes { justify-content: center; }
+  .home h1 { font-size: 2rem; }
+  .foto { width: 200px; height: 200px; }
+  .sobre-grade { grid-template-columns: 1fr; }
+  .topo-conteudo { justify-content: center; padding: 8px 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}

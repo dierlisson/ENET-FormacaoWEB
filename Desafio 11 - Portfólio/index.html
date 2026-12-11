@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfólio de Dierlisson Santos Justiniano, desenvolvedor Android nativo com Kotlin e Jetpack Compose.">
+  <meta name="color-scheme" content="light dark">
+  <title>Dierlisson Santos Justiniano | Portfólio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topo">
+    <div class="container topo-conteudo">
+      <a class="logo" href="#home">DSJ<span>dev</span></a>
+      <nav aria-label="Navegação principal">
+        <ul class="menu">
+          <li><a class="menu-link" href="#home">Home</a></li>
+          <li><a class="menu-link" href="#sobre">Sobre</a></li>
+          <li><a class="menu-link" href="#projetos">Projetos</a></li>
+          <li><a class="menu-link" href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="home" aria-labelledby="nome">
+      <div class="container home-conteudo">
+        <div class="home-texto">
+          <p class="saudacao">Olá, eu sou</p>
+          <h1 id="nome">Dierlisson Santos Justiniano</h1>
+          <p class="cargo">Desenvolvedor Android Nativo</p>
+          <p class="resumo">
+            Construo aplicativos com Kotlin e Jetpack Compose, usando MVVM, Clean Architecture e
+            integração com APIs REST. Agora levando essa qualidade para a web.
+          </p>
+          <div class="acoes">
+            <a class="botao botao-primario" href="#projetos">Ver projetos</a>
+            <a class="botao botao-secundario" href="#contato">Fale comigo</a>
+          </div>
+        </div>
+        <img class="foto" src="img/perfil.png" alt="Foto de perfil de Dierlisson Santos Justiniano" width="260" height="260">
+      </div>
+    </section>
+
+    <section id="sobre" class="secao" aria-labelledby="titulo-sobre">
+      <div class="container">
+        <h2 class="titulo-secao" id="titulo-sobre">Sobre</h2>
+        <div class="sobre-grade">
+          <div class="sobre-texto">
+            <p>
+              Sou desenvolvedor Android e criador de produtos digitais, com experiência em aplicativos
+              nativos, testes com JUnit e MockK e injeção de dependências com Hilt. Sou o idealizador
+              do <strong>Custeria</strong>, aplicativo de gestão para confeitarias.
+            </p>
+            <p>
+              Sou formado em Tecnologia em Sistemas para Internet pelo Ifes, cursando Análise e
+              Desenvolvimento de Sistemas, e também tenho formação em Direito e Eletrotécnica.
+              Atuo na Câmara Municipal de São Mateus, com liderança de equipes e digitalização de processos.
+            </p>
+            <p>São Mateus, ES · Atuação remota</p>
+          </div>
+          <div class="habilidades">
+            <h3>Habilidades</h3>
+            <ul class="tags">
+              <li class="tag">Kotlin</li>
+              <li class="tag">Jetpack Compose</li>
+              <li class="tag">MVVM</li>
+              <li class="tag">Clean Architecture</li>
+              <li class="tag">Hilt</li>
+              <li class="tag">Retrofit</li>
+              <li class="tag">Room</li>
+              <li class="tag">Coroutines e Flow</li>
+              <li class="tag">JUnit e MockK</li>
+              <li class="tag">Git e GitHub</li>
+              <li class="tag">HTML e CSS</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projetos" class="secao secao-alt" aria-labelledby="titulo-projetos">
+      <div class="container">
+        <h2 class="titulo-secao" id="titulo-projetos">Projetos</h2>
+        <div class="cards">
+          <article class="card">
+            <h3>TechEvents</h3>
+            <p>Aplicativo para descoberta e gerenciamento de eventos de tecnologia, com Room e Retrofit para recuperar dados locais em caso de falha de rede. Cobre repositório, ViewModels e integração com API simulada nos testes.</p>
+            <ul class="tags">
+              <li class="tag">Kotlin</li><li class="tag">XML</li><li class="tag">MVVM</li><li class="tag">Room</li><li class="tag">Retrofit</li>
+            </ul>
+            <a class="card-link" href="https://github.com/dierlisson/TechEvents">Ver no GitHub</a>
+          </article>
+          <article class="card">
+            <h3>Pokédex App</h3>
+            <p>Catálogo Android com Jetpack Compose e integração à PokéAPI. Usa Hilt, Retrofit e Room como fonte local quando a rede falha, com testes unitários e de interface.</p>
+            <ul class="tags">
+              <li class="tag">Compose</li><li class="tag">Hilt</li><li class="tag">Retrofit</li><li class="tag">Room</li>
+            </ul>
+            <a class="card-link" href="https://github.com/dierlisson/PokedexApp">Ver no GitHub</a>
+          </article>
+          <article class="card">
+            <h3>FinancApp</h3>
+            <p>Controle financeiro pessoal offline com Jetpack Compose. Room e StateFlow alimentam um painel reativo e as movimentações são organizadas em relatórios por categoria.</p>
+            <ul class="tags">
+              <li class="tag">Compose</li><li class="tag">Room</li><li class="tag">StateFlow</li>
+            </ul>
+            <a class="card-link" href="https://github.com/dierlisson/FinancApp">Ver no GitHub</a>
+          </article>
+          <article class="card">
+            <h3>KanbanTaskApp</h3>
+            <p>Quadro Kanban para gerenciamento de tarefas em Jetpack Compose, com StateFlow para o estado da interface e API REST para as operações. Inclui testes de ViewModel e da interface do quadro.</p>
+            <ul class="tags">
+              <li class="tag">Compose</li><li class="tag">StateFlow</li><li class="tag">API REST</li>
+            </ul>
+            <a class="card-link" href="https://github.com/dierlisson/KanbanTaskApp">Ver no GitHub</a>
+          </article>
+          <article class="card card-destaque">
+            <h3>Custeria</h3>
+            <p>Produto Android publicado na Google Play, criado para ajudar confeiteiros e pequenos negócios de alimentação a calcular custos, definir preços e acompanhar a rentabilidade. Idealizado, desenvolvido, testado e publicado por mim como único desenvolvedor.</p>
+            <ul class="tags">
+              <li class="tag">Kotlin</li><li class="tag">Google Play</li>
+            </ul>
+            <a class="card-link" href="https://play.google.com/store/apps/details?id=com.dsjdev.custeria">Ver na Google Play</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contato" class="secao" aria-labelledby="titulo-contato">
+      <div class="container contato">
+        <h2 class="titulo-secao" id="titulo-contato">Contato</h2>
+        <p>Vamos conversar sobre projetos, vagas ou parcerias? Me encontre nestes canais:</p>
+        <ul class="contato-lista">
+          <li><a class="botao botao-secundario" href="https://www.linkedin.com/in/dierlissonjustiniano/">LinkedIn</a></li>
+          <li><a class="botao botao-secundario" href="https://github.com/dierlisson">GitHub</a></li>
+          <li><a class="botao botao-secundario" href="https://www.dsjdev.com.br/">Site</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <p>© 2026 Dierlisson Santos Justiniano · Feito com HTML e CSS · Desafio 11 da Formação Web Full Stack</p>
+  </footer>
+</body>
+</html>
