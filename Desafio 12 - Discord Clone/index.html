@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Turma Nova Código — #equipe</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+
+  <nav class="servers" aria-label="Servidores">
+    <a class="srv home" href="landing.html" title="Página inicial"><svg viewBox="0 0 24 24"><path d="M4 5a3 3 0 0 1 3-3h10a3 3 0 0 1 3 3v8a3 3 0 0 1-3 3h-6l-5 4v-4a3 3 0 0 1-2-3z"/></svg></a>
+    <span class="sep"></span>
+    <a class="srv s1 ativo" href="#" title="Turma Nova Código">TN</a>
+    <a class="srv s2" href="#" title="Clube de Leitura">CL<span class="badge">19</span></a>
+    <a class="srv s3" href="#" title="Oficina de Arte">OA</a>
+    <a class="srv s4" href="#" title="Time de Futsal">TF<span class="badge">181</span></a>
+    <a class="srv s5" href="#" title="Inglês na Prática">EN</a>
+    <a class="srv s6" href="#" title="Amigos do Bairro">AB</a>
+  </nav>
+
+  <aside class="canais">
+    <div class="canais-topo"><span>Turma Nova Código ⌄</span><span>＋</span></div>
+    <div class="lista">
+      <button class="canal " data-canal="anúncios">anúncios</button><button class="canal " data-canal="regras">regras</button>
+      <p class="cat">Canais de texto</p>
+      <button class="canal novo" data-canal="bate-papo">bate-papo</button><button class="canal novo" data-canal="introdução">introdução</button><button class="canal " data-canal="atendimento">atendimento</button>
+      <p class="cat">formações</p>
+      <button class="canal " data-canal="análise-de-dados">análise-de-dados</button><button class="canal novo" data-canal="android">android</button><button class="canal " data-canal="backend">backend</button><button class="canal " data-canal="ios">ios</button><button class="canal " data-canal="web">web</button>
+      <p class="cat">projeto-final</p>
+      <button class="canal ativo" data-canal="equipe">equipe</button>
+      <p class="cat">Canais de voz</p>
+      <button class="canal voz" data-canal="sala-de-estudo">sala-de-estudo</button>
+      <button class="canal voz" data-canal="bate-papo-voz">bate-papo</button>
+    </div>
+    <div class="usuario">
+      <span class="av p c2" data-s="on">V</span>
+      <div class="nome">Visitante<small>Disponível</small></div>
+      <button class="ic off" aria-label="Microfone mudo">🎙</button><button class="ic off" aria-label="Fone mudo">🎧</button><button class="ic" aria-label="Configurações">⚙</button>
+    </div>
+  </aside>
+
+  <main class="chat">
+    <header class="chat-topo">
+      <span class="hash">#</span><span id="titulo">equipe</span>
+      <div class="acoes"><input class="busca" type="search" placeholder="Buscar Turma Nova Código" aria-label="Buscar"></div>
+    </header>
+
+    <div class="msgs">
+      <div class="msg cont"><span class="av"></span><div>obrigada <span class="mencao">@Bento</span></div></div>
+      <div class="msg cont"><span class="av"></span><div><span class="mencao">@Duda</span> como está o andamento do projeto?</div></div>
+
+      <div class="msg">
+        <p class="resp"><span class="av p c4" style="width:16px;height:16px;font-size:.5rem">D</span><span class="mencao">@Duda</span> como está o andamento do projeto?</p>
+        <span class="av c1">A</span>
+        <div><div class="meta">Aline Souza <span class="tag dev">DEV</span><small>07/12/2026 09:02</small></div>Posso te chamar na DM?</div>
+      </div>
+      <div class="msg">
+        <span class="av c4">D</span>
+        <div><div class="meta">Duda Alves <span class="tag dev">DEV</span><small>07/12/2026 09:12</small></div>claro, pode sim!</div>
+      </div>
+      <div class="msg">
+        <span class="av c7">G</span>
+        <div><div class="meta">Gabi Moura<small>07/12/2026 19:59</small></div><span class="mencao">@Duda Alves</span> Estou precisando do seu GitHub para te dar acesso ao repositório e ao projeto.</div>
+      </div>
+
+      <div class="dia">8 de dezembro de 2026</div>
+      <div class="msg">
+        <span class="av c4">D</span>
+        <div>
+          <div class="meta">Duda Alves <span class="tag dev">DEV</span><small>08/12/2026 15:04</small></div>
+          <a href="#">https://github.com/duda-exemplo</a>
+          <div class="embed">
+            <div><small>GitHub</small><h4><a href="#">duda-exemplo - Overview</a></h4><p>Estudante de Desenvolvimento de Sistemas · duda-exemplo</p></div>
+            <div class="foto" role="img" aria-label="Foto de perfil de exemplo"></div>
+          </div>
+          <button class="reacao">👍 1</button> <button class="reacao add" aria-label="Adicionar reação">☺</button>
+        </div>
+      </div>
+    </div>
+
+    <form class="entrada" onsubmit="return false">
+      <button type="button" class="ic" aria-label="Anexar">＋</button>
+      <input id="campo" type="text" placeholder="Conversar em #equipe" aria-label="Mensagem">
+      <button type="button" class="ic" aria-label="Presente">🎁</button><button type="button" class="ic" aria-label="GIF">GIF</button><button type="button" class="ic" aria-label="Emoji">☺</button>
+    </form>
+  </main>
+
+  <aside class="membros">
+    <h5>Atividade — 1</h5>
+    <div class="ativ"><span class="av p c5">M</span><div>Marta<small>Jogando Corrida 3D</small><small>Há 3 sem.</small></div><span class="jogo"></span></div>
+    <h5>Disponível — 52</h5>
+    <div class="membro"><span class="av p c1" data-s="ativo">A</span><div>Aline Souza</div></div><div class="membro"><span class="av p c2" data-s="on">B</span><div>Bento Lima<span class='tag dev'>VICE</span></div></div><div class="membro"><span class="av p c3" data-s="ausente">C</span><div>Caio Ramos<small>Jogando Xadrez Online</small></div></div><div class="membro"><span class="av p c4" data-s="on">D</span><div>Duda Alves<span class='tag dev'>DEV</span></div></div><div class="membro"><span class="av p c5" data-s="ocupado">E</span><div>Enzo Pires</div></div><div class="membro"><span class="av p c6" data-s="on">F</span><div>Fabi Nunes</div></div><div class="membro"><span class="av p c7" data-s="on">G</span><div>Gabi Moura<span class='tag dev'>LOUD</span></div></div><div class="membro"><span class="av p c8" data-s="ausente">H</span><div>Hugo Reis<small>Jogando Corrida 3D</small></div></div>
+  </aside>
+
+</div>
+<script>
+  // Troca de canal: só muda o título, o placeholder e o canal destacado
+  const titulo = document.getElementById("titulo"), campo = document.getElementById("campo");
+  document.querySelectorAll(".canal").forEach(btn => btn.addEventListener("click", () => {
+    document.querySelectorAll(".canal").forEach(b => b.classList.remove("ativo"));
+    btn.classList.add("ativo"); btn.classList.remove("novo");
+    titulo.textContent = btn.dataset.canal;
+    campo.placeholder = "Conversar em #" + btn.dataset.canal;
+    document.title = "Turma Nova Código — #" + btn.dataset.canal;
+  }));
+</script>
+</body>
+</html>

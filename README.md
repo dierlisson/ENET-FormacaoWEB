@@ -32,7 +32,7 @@ ENET-FormacaoWEB/
 | 09 | [Restaurante](Desafio%2009%20-%20Restaurante/) | Imagens de fundo, cardápio e seções | ✅ Concluído |
 | 10 | [Login Page](Desafio%2010%20-%20Login%20Page/) | Pseudoclasses e feedback visual | ✅ Concluído |
 | 11 | [Portfólio](Desafio%2011%20-%20Portf%C3%B3lio/) | Projetos, habilidades e contato | ✅ Concluído |
-| 12 | Discord Clone | Barras laterais, canais e chat | ⏳ Pendente |
+| 12 | [Discord Clone](Desafio%2012%20-%20Discord%20Clone/) | CSS Grid, interface de chat e home page | ✅ Concluído |
 | 13 | Blog | Listagem de posts e barra lateral | ⏳ Pendente |
 | 14 | Navbar | Menu responsivo com dropdowns em CSS | ⏳ Pendente |
 | 15 | Página Temática | Identidade visual autoral | ⏳ Pendente |

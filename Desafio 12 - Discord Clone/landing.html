@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Clone da home do Discord, criado como estudo de HTML e CSS.">
+  <title>Discord — Seu lugar para conversar</title>
+  <link rel="stylesheet" href="landing.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <a class="logo" href="#inicio" aria-label="Discord, início">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="10" fill="#7c6cff"/><path d="M8 11a3 3 0 0 1 3-3h10a3 3 0 0 1 3 3v6a3 3 0 0 1-3 3h-6l-5 4v-4a3 3 0 0 1-2-3z" fill="#fff"/></svg>
+      Discord
+    </a>
+    <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="Abrir menu">
+    <label for="menu-toggle" class="menu-icon" aria-hidden="true"><span></span></label>
+    <nav class="menu">
+      <ul>
+        <li><a href="#baixar">Baixar</a></li>
+        <li><a href="#recursos">Descobrir</a></li>
+        <li><a href="#comunidades">Comunidades</a></li>
+        <li><a href="#seguranca">Segurança</a></li>
+        <li><a href="#tecnologia">Suporte</a></li>
+      </ul>
+      <a class="btn btn-light" href="#baixar">Entrar</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-texto">
+        <h1>Imagine um lugar...</h1>
+        <p>...onde você pode pertencer a um clube escolar, a um grupo de arte ou a uma comunidade mundial de dev. Onde você pode passar o tempo todo ou só trocar uma ideia. Um lugar que faz conversar com a turma ser mais fácil, e mais divertido, todo dia.</p>
+        <div class="hero-botoes">
+          <a class="btn btn-primary" href="#baixar">Baixar para Windows</a>
+          <a class="btn btn-dark" href="index.html">Abrir o Discord no navegador</a>
+        </div>
+      </div>
+
+      <div class="app" role="img" aria-label="Exemplo da tela do app: servidores, canais, mensagens e membros">
+        <div class="app-servers">
+          <span class="srv srv-home"></span><span class="srv srv-a">DV</span><span class="srv srv-b">FS</span><span class="srv srv-c">GM</span>
+        </div>
+        <div class="app-canais">
+          <h3>Turma Full Stack</h3>
+          <p class="cat">Texto</p>
+          <p class="canal ativo"># geral</p>
+          <p class="canal"># duvidas-css</p>
+          <p class="canal"># projetos</p>
+          <p class="cat">Voz</p>
+          <p class="canal">🔊 Estudo em grupo</p>
+        </div>
+        <div class="app-chat">
+          <p class="chat-topo"># geral</p>
+          <div class="msg"><span class="av av1"></span><div><b>Lia</b> <small>hoje às 20:41</small><br>Alguém pode revisar meu Flexbox?</div></div>
+          <div class="msg"><span class="av av2"></span><div><b>Davi</b> <small>hoje às 20:43</small><br>Manda o link, eu dou uma olhada!</div></div>
+          <div class="msg"><span class="av av3"></span><div><b>Nina</b> <small>hoje às 20:44</small><br>Já subi o desafio 12 no GitHub 🎉</div></div>
+          <p class="campo">Conversar em #geral</p>
+        </div>
+        <div class="app-membros">
+          <p class="cat">Online — 3</p>
+          <p class="membro"><span class="av av1"></span>Lia</p>
+          <p class="membro"><span class="av av2"></span>Davi</p>
+          <p class="membro"><span class="av av3"></span>Nina</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="bloco" id="recursos">
+      <div class="bloco-texto">
+        <h2>Crie um lugar só de convidados onde você pertence</h2>
+        <p>Servidores do Discord são organizados em canais por assunto, onde rolam as conversas sobre projetos, dúvidas e memes. Ou só para dar uma passada e trocar uma ideia.</p>
+      </div>
+      <img src="img/comunidade.svg" alt="Ilustração de várias pessoas conectadas em uma comunidade">
+    </section>
+
+    <section class="bloco invertido" id="comunidades">
+      <div class="bloco-texto">
+        <h2>Onde ficar junto é fácil</h2>
+        <p>Entre num canal de voz quando estiver livre. Amigos da turma podem ver você por lá e entrar para falar na hora, sem ligar nem combinar nada. Compartilhe a tela para estudar junto.</p>
+      </div>
+      <img src="img/voz.svg" alt="Ilustração de ondas sonoras representando uma conversa por voz">
+    </section>
+
+    <section class="bloco" id="seguranca">
+      <div class="bloco-texto">
+        <h2>De poucos a uma comunidade enorme</h2>
+        <p>Cargos, moderação e filtros ajudam a cuidar do ambiente conforme o grupo cresce. Você decide as regras e quem pode fazer o quê.</p>
+      </div>
+      <img src="img/seguranca.svg" alt="Ilustração de um escudo com sinal de confirmação">
+    </section>
+
+    <section class="bloco invertido" id="tecnologia">
+      <div class="bloco-texto">
+        <h2>Tecnologia confiável para ficar perto</h2>
+        <p>Voz de baixa latência e vídeo de alta qualidade fazem parecer que todo mundo está na mesma sala. Menos atraso, mais conversa fluindo.</p>
+      </div>
+      <img src="img/voz.svg" alt="Ilustração de ondas sonoras representando voz de baixa latência">
+    </section>
+
+    <section class="cards">
+      <h2>Tudo o que a sua turma precisa</h2>
+      <div class="cards-grade">
+        <article class="card"><span class="emoji">💬</span><h3>Canais de texto</h3><p>Organize as conversas por assunto e encontre tudo depois.</p></article>
+        <article class="card"><span class="emoji">🎙️</span><h3>Canais de voz</h3><p>Fale com a turma enquanto estuda, joga ou trabalha.</p></article>
+        <article class="card"><span class="emoji">🎭</span><h3>Cargos e cores</h3><p>Dê papéis e permissões diferentes para cada pessoa.</p></article>
+        <article class="card"><span class="emoji">🔔</span><h3>Notificações</h3><p>Receba só o que importa e silencie o resto.</p></article>
+      </div>
+    </section>
+
+    <section class="cta" id="baixar">
+      <h2>Pronto para começar a sua jornada?</h2>
+      <p>Baixe o app ou use direto pelo navegador. É grátis.</p>
+      <a class="btn btn-primary btn-grande" href="index.html">Abrir o Discord</a>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="rodape-grade">
+      <div>
+        <a class="logo" href="#inicio">Discord</a>
+        <p>Projeto de estudo da Formação Web Full Stack.</p>
+      </div>
+      <div>
+        <h4>Produto</h4>
+        <ul><li><a href="#recursos">Recursos</a></li><li><a href="#baixar">Baixar</a></li></ul>
+      </div>
+      <div>
+        <h4>Comunidade</h4>
+        <ul><li><a href="#comunidades">Voz e texto</a></li><li><a href="#seguranca">Segurança</a></li></ul>
+      </div>
+      <div>
+        <h4>Autor</h4>
+        <ul><li><a href="https://github.com/dierlisson" target="_blank" rel="noopener">GitHub</a></li><li><a href="https://github.com/Escola-Nova-Era/form-web" target="_blank" rel="noopener">Escola Nova Era</a></li></ul>
+      </div>
+    </div>
+    <p class="copy">© 2026 — feito por Dierlisson Santos Justiniano. Clone feito só para estudo da home do discord.com. Discord é marca de seus donos, sem relação com a empresa.</p>
+  </footer>
+
+</body>
+</html>
