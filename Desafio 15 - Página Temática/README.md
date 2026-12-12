@@ -1,6 +1,6 @@
 # Desafio 15 — Página Temática: Altitude
 
-Página temática sobre **drones**, meu hobby: paisagens vistas do alto, paisagens em movimento e takes em que um único elemento se move sobre um fundo quase parado. Feita só com HTML e CSS (sem frameworks e sem JavaScript), como desafio final da Formação Web Full Stack (Escola Nova Era Tech). As ilustrações da pasta `img/` são próprias e ocupam o lugar das minhas fotos e vídeos.
+Página temática sobre **drones**, meu hobby: paisagens vistas do alto, paisagens em movimento e takes em que um único elemento se move sobre um fundo quase parado. Feita só com HTML e CSS (sem frameworks e sem JavaScript), como desafio final da Formação Web Full Stack (Escola Nova Era Tech). As ilustrações da pasta `img/` são próprias.
 
 **Site no ar:** [altitude.dsjdev.com.br](https://altitude.dsjdev.com.br)
 
@@ -36,7 +36,6 @@ Página temática sobre **drones**, meu hobby: paisagens vistas do alto, paisage
 7. Em **Links úteis**, cada card abre o site oficial numa nova aba.
 8. Clique em ☾/☀ para trocar o tema e diminua a janela para ver o menu mobile.
 
-## Como trocar pelas minhas mídias
+## Aviso
 
-- **Vídeo do banner:** salve um MP4 curto (5 a 15 s, sem som, até ~5 MB) como `img/hero.mp4`. Enquanto ele não existir, aparece a ilustração `img/hero.svg`.
-- **Fotos da galeria:** salve as fotos em `img/` e troque o `src` das tags `<img>` na galeria e no lightbox correspondente.
+Projeto feito para fins didáticos, como exercício da Formação Web Full Stack. As informações sobre regras de voo são um resumo de estudo e não substituem os sites oficiais da ANAC, do DECEA e da ANATEL.
