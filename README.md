@@ -34,7 +34,7 @@ ENET-FormacaoWEB/
 | 11 | [Portfólio](Desafio%2011%20-%20Portf%C3%B3lio/) | Projetos, habilidades e contato | ✅ Concluído |
 | 12 | [Discord Clone](Desafio%2012%20-%20Discord%20Clone/) | CSS Grid, interface de chat e home page | ✅ Concluído |
 | 13 | [Blog](Desafio%2013%20-%20Blog/) | Listagem de posts e barra lateral | ✅ Concluído |
-| 14 | Navbar | Menu responsivo com dropdowns em CSS | ⏳ Pendente |
+| 14 | [Navbar](Desafio%2014%20-%20Navbar/) | Menu responsivo com submenus em CSS | ✅ Concluído |
 | 15 | Página Temática | Identidade visual autoral | ⏳ Pendente |
 
 ## Tecnologias
