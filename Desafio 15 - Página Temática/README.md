@@ -2,6 +2,8 @@
 
 Página temática sobre **drones**, meu hobby: paisagens vistas do alto, paisagens em movimento e takes em que um único elemento se move sobre um fundo quase parado. Feita só com HTML e CSS (sem frameworks e sem JavaScript), como desafio final da Formação Web Full Stack (Escola Nova Era Tech). As ilustrações da pasta `img/` são próprias e ocupam o lugar das minhas fotos e vídeos.
 
+**Site no ar:** [altitude.dsjdev.com.br](https://altitude.dsjdev.com.br)
+
 ## Estrutura
 
 - **Header** fixo com logo, menu, botão de tema e menu mobile
