@@ -35,7 +35,7 @@ ENET-FormacaoWEB/
 | 12 | [Discord Clone](Desafio%2012%20-%20Discord%20Clone/) | CSS Grid, interface de chat e home page | ✅ Concluído |
 | 13 | [Blog](Desafio%2013%20-%20Blog/) | Listagem de posts e barra lateral | ✅ Concluído |
 | 14 | [Navbar](Desafio%2014%20-%20Navbar/) | Menu responsivo com submenus em CSS | ✅ Concluído |
-| 15 | Página Temática | Identidade visual autoral | ⏳ Pendente |
+| 15 | [Página Temática](Desafio%2015%20-%20P%C3%A1gina%20Tem%C3%A1tica/) | Identidade visual autoral (drones) | ✅ Concluído |
 
 ## Tecnologias
 

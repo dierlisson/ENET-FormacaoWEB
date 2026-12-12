@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Altitude: página temática sobre drones, paisagens vistas do alto e takes de movimento, por Dierlisson Justiniano.">
+  <meta name="theme-color" content="#0b1118">
+  <title>Altitude | Drones, paisagens e movimento</title>
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Controles só em CSS: tema e menu mobile -->
+  <input type="checkbox" id="tema" class="sr-only" aria-label="Alternar tema claro e escuro">
+  <input type="checkbox" id="menu" class="sr-only" aria-label="Abrir menu">
+
+  <div class="pagina">
+
+    <!-- HEADER -->
+    <header class="header">
+      <div class="container header__inner">
+        <a href="#inicio" class="logo" aria-label="Altitude, voltar ao início">
+          <svg class="logo__icone" viewBox="0 0 48 48" aria-hidden="true">
+            <circle cx="10" cy="10" r="7"/><circle cx="38" cy="10" r="7"/>
+            <circle cx="10" cy="38" r="7"/><circle cx="38" cy="38" r="7"/>
+            <path d="M15 15 L33 33 M33 15 L15 33"/><rect x="18" y="18" width="12" height="12" rx="3"/>
+          </svg>
+          <span>ALTI<b>TUDE</b></span>
+        </a>
+
+        <nav class="nav" aria-label="Navegação principal">
+          <ul class="nav__lista">
+            <li><a href="#hobby" class="nav__link">O hobby</a></li>
+            <li><a href="#takes" class="nav__link">Takes</a></li>
+            <li><a href="#galeria" class="nav__link">Galeria</a></li>
+            <li><a href="#equipamento" class="nav__link">Equipamento</a></li>
+            <li><a href="#voo-seguro" class="nav__link">Voo seguro</a></li>
+            <li><a href="#links" class="nav__link">Links úteis</a></li>
+            <li><a href="#contato" class="btn btn--pequeno">Contato</a></li>
+          </ul>
+        </nav>
+
+        <div class="header__acoes">
+          <label for="tema" class="icone-btn" title="Alternar tema">
+            <span class="icone-btn__sol" aria-hidden="true">☀</span>
+            <span class="icone-btn__lua" aria-hidden="true">☾</span>
+          </label>
+          <label for="menu" class="icone-btn menu-btn" title="Menu">
+            <span></span><span></span><span></span>
+          </label>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- BANNER com vídeo e HUD de câmera -->
+      <section class="hero" id="inicio" aria-labelledby="hero-titulo">
+        <video class="hero__video" autoplay muted loop playsinline poster="img/hero.svg" aria-hidden="true">
+          <source src="img/hero.mp4" type="video/mp4">
+        </video>
+        <div class="hero__escurecer" aria-hidden="true"></div>
+
+        <div class="hud" aria-hidden="true">
+          <div class="hud__grade"><span></span><span></span><span></span><span></span></div>
+          <div class="hud__mira"></div>
+          <div class="hud__canto hud__canto--se"><span class="rec">REC</span><span class="hud__tempo">00:00:12:08</span></div>
+          <div class="hud__canto hud__canto--sd"><span>GPS 18</span><span class="sinal"><i></i><i></i><i></i><i></i></span><span class="bateria"><i></i></span><span>87%</span></div>
+          <div class="hud__canto hud__canto--ie"><span>ALT <b class="alt-contador"></b> m</span><span>DIST 342 m</span><span>VEL 8,4 m/s</span></div>
+          <div class="hud__canto hud__canto--id"><span>4K · 30 fps</span><span>ISO 100</span><span>1/60</span><span>ND16</span></div>
+          <div class="hud__horizonte"></div>
+        </div>
+
+        <div class="container hero__conteudo">
+          <p class="etiqueta">Fotografia e vídeo aéreo · hobby</p>
+          <h1 id="hero-titulo" class="hero__titulo">O mundo fica <span class="destaque">mais calmo</span> visto de cima.</h1>
+          <p class="hero__texto">Paisagens, paisagens em movimento e aquele take em que só uma coisa se move enquanto o resto da cena parece parado. Bem-vindo ao meu diário de voo.</p>
+          <div class="hero__botoes">
+            <a href="#galeria" class="btn">Ver galeria</a>
+            <a href="#takes" class="btn btn--contorno">Tipos de take</a>
+          </div>
+        </div>
+
+        <a href="#hobby" class="hero__rolar" aria-label="Rolar para a próxima seção"><span></span></a>
+      </section>
+
+      <!-- Altímetro lateral (acompanha a rolagem) -->
+      <div class="altimetro" aria-hidden="true">
+        <span>120</span><span>90</span><span>60</span><span>30</span><span>0</span>
+        <i class="altimetro__marcador"></i>
+      </div>
+
+      <!-- 0 m: O HOBBY -->
+      <section class="secao" id="hobby" aria-labelledby="hobby-titulo">
+        <div class="container secao__duas-colunas">
+          <div>
+            <p class="altitude">ALT 000 m · decolagem</p>
+            <h2 id="hobby-titulo" class="secao__titulo">Por que eu voo</h2>
+            <p class="texto">Comecei a pilotar pela curiosidade de ver lugares conhecidos de um jeito novo. Do alto, uma praia vira desenho, uma estrada vira linha e uma cidade vira mapa. Já passei por drones de câmera e por FPV, e hoje o drone é o hobby que mistura o que eu mais gosto: estar ao ar livre, planejar e mexer com tecnologia.</p>
+            <p class="texto">O meu estilo preferido é o contraste: <strong>o fundo quase estático e um único ponto em movimento</strong>, como um carro cortando a serra, um barco riscando o mar ou uma pessoa caminhando na areia.</p>
+          </div>
+          <ul class="numeros">
+            <li class="card card--numero"><strong>6</strong><span>drones já pilotados, de câmera e FPV</span></li>
+            <li class="card card--numero"><strong>120 m</strong><span>altura máxima do voo recreativo</span></li>
+            <li class="card card--numero"><strong>4K</strong><span>para recortar e estabilizar na edição</span></li>
+            <li class="card card--numero"><strong>∞</strong><span>vontade de achar o próximo lugar</span></li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- 30 m: TIPOS DE TAKE -->
+      <section class="secao secao--alt" id="takes" aria-labelledby="takes-titulo">
+        <div class="container">
+          <p class="altitude">ALT 030 m · subindo</p>
+          <h2 id="takes-titulo" class="secao__titulo">Tipos de take que eu gosto</h2>
+          <p class="secao__intro">Cada movimento de câmera conta a cena de um jeito. Passe o mouse para ver o movimento.</p>
+
+          <div class="grade grade--3">
+            <article class="card card--take">
+              <svg class="take__icone take__icone--reveal" viewBox="0 0 64 64" aria-hidden="true"><path class="i-fundo" d="M4 52 L22 30 L32 40 L44 24 L60 52 Z"/><rect class="i-movel" x="6" y="8" width="52" height="16" rx="3"/></svg>
+              <h3 class="card__titulo">Reveal</h3>
+              <p>A câmera começa atrás de algo, uma árvore ou um morro, e avança até revelar a paisagem inteira.</p>
+              <span class="tag">paisagem</span>
+            </article>
+            <article class="card card--take">
+              <svg class="take__icone take__icone--orbita" viewBox="0 0 64 64" aria-hidden="true"><ellipse class="i-linha" cx="32" cy="34" rx="24" ry="10"/><path class="i-fundo" d="M26 34 L32 18 L38 34 Z"/><circle class="i-movel" cx="56" cy="34" r="4"/></svg>
+              <h3 class="card__titulo">Órbita</h3>
+              <p>O drone gira em volta de um ponto, como um farol ou uma pedra no mar, mantendo o assunto no centro.</p>
+              <span class="tag">paisagem em movimento</span>
+            </article>
+            <article class="card card--take">
+              <svg class="take__icone take__icone--top" viewBox="0 0 64 64" aria-hidden="true"><rect class="i-fundo" x="8" y="8" width="48" height="48" rx="4"/><path class="i-linha" d="M8 24 H56 M8 40 H56 M24 8 V56 M40 8 V56"/><circle class="i-movel" cx="16" cy="32" r="4"/></svg>
+              <h3 class="card__titulo">Top-down</h3>
+              <p>Câmera apontada 90° para baixo. O chão vira composição gráfica de linhas, cores e texturas.</p>
+              <span class="tag">paisagem</span>
+            </article>
+            <article class="card card--take">
+              <svg class="take__icone take__icone--tracking" viewBox="0 0 64 64" aria-hidden="true"><path class="i-fundo" d="M2 50 C20 40 30 54 62 36"/><path class="i-linha" d="M2 50 C20 40 30 54 62 36"/><rect class="i-movel" x="4" y="42" width="10" height="6" rx="2"/></svg>
+              <h3 class="card__titulo">Tracking</h3>
+              <p>O drone acompanha algo em movimento, um carro, uma bike ou um barco, enquanto o cenário passa devagar.</p>
+              <span class="tag">objeto em movimento</span>
+            </article>
+            <article class="card card--take">
+              <svg class="take__icone take__icone--hyper" viewBox="0 0 64 64" aria-hidden="true"><circle class="i-linha" cx="32" cy="32" r="22"/><path class="i-linha" d="M32 32 V16"/><path class="i-movel" d="M32 32 L46 40"/></svg>
+              <h3 class="card__titulo">Hyperlapse</h3>
+              <p>Muitas fotos em intervalos, montadas em vídeo. Nuvens correm, sombras andam e o dia passa em segundos.</p>
+              <span class="tag">paisagem em movimento</span>
+            </article>
+            <article class="card card--take">
+              <svg class="take__icone take__icone--parado" viewBox="0 0 64 64" aria-hidden="true"><rect class="i-fundo" x="6" y="12" width="52" height="40" rx="4"/><path class="i-linha" d="M6 40 H58"/><circle class="i-movel" cx="12" cy="36" r="3"/></svg>
+              <h3 class="card__titulo">Fundo parado</h3>
+              <p>Drone travado no ar, quadro fixo, e só um elemento cruza a cena. É o meu take preferido.</p>
+              <span class="tag tag--forte">meu estilo</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 60 m: GALERIA -->
+      <section class="secao" id="galeria" aria-labelledby="galeria-titulo">
+        <div class="container">
+          <p class="altitude">ALT 060 m · enquadrando</p>
+          <h2 id="galeria-titulo" class="secao__titulo">Galeria</h2>
+          <p class="secao__intro">Clique em uma imagem para ampliar. As ilustrações abaixo ocupam o lugar das minhas fotos e vídeos.</p>
+
+          <ul class="galeria">
+            <li class="galeria__item galeria__item--largo"><a href="#foto-litoral"><img src="img/litoral.svg" alt="Praia vista de cima, com ondas chegando na areia" loading="lazy"><span class="galeria__legenda">Litoral · top-down</span></a></li>
+            <li class="galeria__item galeria__item--alto"><a href="#foto-estrada"><img src="img/estrada.svg" alt="Estrada em curva na serra com um carro passando" loading="lazy"><span class="galeria__legenda">Estrada · tracking</span></a></li>
+            <li class="galeria__item"><a href="#foto-serra"><img src="img/serra.svg" alt="Serra com neblina entre os morros ao amanhecer" loading="lazy"><span class="galeria__legenda">Serra · reveal</span></a></li>
+            <li class="galeria__item"><a href="#foto-rio"><img src="img/rio.svg" alt="Rio fazendo curvas no meio da mata" loading="lazy"><span class="galeria__legenda">Rio · paisagem</span></a></li>
+            <li class="galeria__item"><a href="#foto-barco"><img src="img/barco.svg" alt="Mar calmo visto do alto com um barco deixando rastro" loading="lazy"><span class="galeria__legenda">Mar · fundo parado</span></a></li>
+            <li class="galeria__item galeria__item--largo"><a href="#foto-cidade"><img src="img/cidade.svg" alt="Cidade à noite vista do alto com ruas iluminadas" loading="lazy"><span class="galeria__legenda">Cidade · hyperlapse</span></a></li>
+          </ul>
+        </div>
+
+        <!-- Lightbox com :target (sem JavaScript) -->
+        <div class="lightbox" id="foto-litoral"><a href="#galeria" class="lightbox__fechar" aria-label="Fechar">×</a><figure><img src="img/litoral.svg" alt="Praia vista de cima, com ondas chegando na areia"><figcaption>Litoral · top-down · 80 m</figcaption></figure></div>
+        <div class="lightbox" id="foto-serra"><a href="#galeria" class="lightbox__fechar" aria-label="Fechar">×</a><figure><img src="img/serra.svg" alt="Serra com neblina entre os morros ao amanhecer"><figcaption>Serra · reveal · 110 m</figcaption></figure></div>
+        <div class="lightbox" id="foto-estrada"><a href="#galeria" class="lightbox__fechar" aria-label="Fechar">×</a><figure><img src="img/estrada.svg" alt="Estrada em curva na serra com um carro passando"><figcaption>Estrada · tracking · 60 m</figcaption></figure></div>
+        <div class="lightbox" id="foto-rio"><a href="#galeria" class="lightbox__fechar" aria-label="Fechar">×</a><figure><img src="img/rio.svg" alt="Rio fazendo curvas no meio da mata"><figcaption>Rio · paisagem · 120 m</figcaption></figure></div>
+        <div class="lightbox" id="foto-barco"><a href="#galeria" class="lightbox__fechar" aria-label="Fechar">×</a><figure><img src="img/barco.svg" alt="Mar calmo visto do alto com um barco deixando rastro"><figcaption>Mar · fundo parado · 90 m</figcaption></figure></div>
+        <div class="lightbox" id="foto-cidade"><a href="#galeria" class="lightbox__fechar" aria-label="Fechar">×</a><figure><img src="img/cidade.svg" alt="Cidade à noite vista do alto com ruas iluminadas"><figcaption>Cidade · hyperlapse · 100 m</figcaption></figure></div>
+      </section>
+
+      <!-- 90 m: HANGAR (equipamento) + CHECKLIST -->
+      <section class="secao secao--alt" id="equipamento" aria-labelledby="equip-titulo">
+        <div class="container">
+          <p class="altitude">ALT 090 m · ajustando</p>
+          <h2 id="equip-titulo" class="secao__titulo">Meu hangar</h2>
+          <p class="secao__intro">Os drones que eu uso hoje e os que já passaram pelas minhas mãos.</p>
+
+          <h3 class="subtitulo">Em uso</h3>
+          <div class="grade grade--2">
+            <article class="card card--drone">
+              <div class="drone__topo"><span class="selo selo--ativo">em uso</span><span class="drone__peso">249 g</span></div>
+              <h4 class="card__titulo">DJI Lito X1</h4>
+              <p>O companheiro do dia a dia: leve, rápido de montar e com sensores de obstáculo em todas as direções. Perfeito para sair voando sem burocracia.</p>
+              <ul class="specs">
+                <li>sensor 1/1.3"</li><li>48 MP</li><li>4K 60 fps HDR</li><li>4K 100 fps câmera lenta</li><li>até 36 min</li><li>LiDAR frontal</li>
+              </ul>
+            </article>
+            <article class="card card--drone">
+              <div class="drone__topo"><span class="selo selo--ativo">em uso</span><span class="drone__peso">~250 g</span></div>
+              <h4 class="card__titulo">DJI Mini 5 Pro</h4>
+              <p>O da imagem caprichada: sensor grande para pôr do sol e noite, e gimbal que gira para gravar na vertical sem cortar a cena.</p>
+              <ul class="specs">
+                <li>sensor 1"</li><li>50 MP</li><li>4K 120 fps</li><li>4K 60 fps HDR</li><li>até 36 min</li><li>gimbal vertical</li>
+              </ul>
+            </article>
+          </div>
+
+          <h3 class="subtitulo">Já pilotei</h3>
+          <div class="grade grade--4">
+            <article class="card card--drone card--antigo">
+              <div class="drone__topo"><span class="selo">anterior</span><span class="drone__peso">cinewhoop</span></div>
+              <h4 class="card__titulo">DJI Avata 2</h4>
+              <p>Voo de óculos em primeira pessoa, passando perto das coisas com proteção nas hélices.</p>
+              <ul class="specs"><li>FPV</li><li>sensor 1/1.3"</li><li>4K 60 fps</li><li>~23 min</li></ul>
+            </article>
+            <article class="card card--drone card--antigo">
+              <div class="drone__topo"><span class="selo">anterior</span><span class="drone__peso">595 g</span></div>
+              <h4 class="card__titulo">DJI Air 2S</h4>
+              <p>O primeiro sensor de 1 polegada que usei: cores e detalhes que mudaram meu jeito de editar.</p>
+              <ul class="specs"><li>sensor 1"</li><li>20 MP</li><li>5.4K 30 fps</li><li>~31 min</li></ul>
+            </article>
+            <article class="card card--drone card--antigo">
+              <div class="drone__topo"><span class="selo">anterior</span><span class="drone__peso">o primeiro</span></div>
+              <h4 class="card__titulo">FIMI X8 SE 2020</h4>
+              <p>Onde tudo começou: aprendi enquadramento, retorno para casa e a planejar bateria.</p>
+              <ul class="specs"><li>4K</li><li>gimbal 3 eixos</li><li>até 8 km</li><li>~35 min</li></ul>
+            </article>
+            <article class="card card--drone card--antigo">
+              <div class="drone__topo"><span class="selo">anterior</span><span class="drone__peso">manual</span></div>
+              <h4 class="card__titulo">FPV comum</h4>
+              <p>Sem estabilização e sem GPS: puro controle manual. Ensina muito sobre como um drone voa de verdade.</p>
+              <ul class="specs"><li>FPV</li><li>modo acro</li><li>óculos</li></ul>
+            </article>
+          </div>
+
+          <div class="secao__duas-colunas secao__duas-colunas--topo equip__extras">
+            <div>
+              <h3 class="subtitulo">Na mochila</h3>
+              <ul class="lista-icones">
+                <li><span aria-hidden="true">🔋</span><div><strong>Baterias extras</strong><p>Três baterias garantem a luz boa do fim de tarde inteira.</p></div></li>
+                <li><span aria-hidden="true">🕶️</span><div><strong>Filtros ND</strong><p>Escurecem a lente para usar velocidade baixa e deixar o movimento suave.</p></div></li>
+                <li><span aria-hidden="true">💾</span><div><strong>Cartão rápido</strong><p>microSD V30 ou melhor para gravar 4K sem travar.</p></div></li>
+                <li><span aria-hidden="true">🧭</span><div><strong>Apps de previsão</strong><p>Vento, chuva e índice solar conferidos antes de sair de casa.</p></div></li>
+              </ul>
+            </div>
+
+            <div class="checklist card">
+              <h3 class="card__titulo">Checklist antes de decolar</h3>
+              <p class="checklist__ajuda">Marque os itens. Quando tudo estiver ok, o voo é liberado.</p>
+              <ul class="checklist__lista">
+                <li><label><input type="checkbox"> Drone cadastrado na ANAC (SISANT)</label></li>
+                <li><label><input type="checkbox"> Autorização de voo aprovada no SARPAS (DECEA)</label></li>
+                <li><label><input type="checkbox"> Baterias carregadas (drone e controle)</label></li>
+                <li><label><input type="checkbox"> Hélices sem trincas e bem encaixadas</label></li>
+                <li><label><input type="checkbox"> Vento e chuva conferidos na previsão</label></li>
+                <li><label><input type="checkbox"> Área livre de pessoas e sem restrição</label></li>
+                <li><label><input type="checkbox"> Ponto de retorno (home) gravado no GPS</label></li>
+                <li><label><input type="checkbox"> Cartão de memória com espaço</label></li>
+              </ul>
+              <p class="checklist__status"><span class="status-pendente">⏳ Aguardando checklist</span><span class="status-ok">✅ Pronto para decolar!</span></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 120 m: VOO SEGURO -->
+      <section class="secao" id="voo-seguro" aria-labelledby="regras-titulo">
+        <div class="container">
+          <p class="altitude">ALT 120 m · teto do voo recreativo</p>
+          <h2 id="regras-titulo" class="secao__titulo">Voo seguro e dentro da regra</h2>
+          <p class="secao__intro">Um resumo do que eu sigo no Brasil. As regras mudam, então confira sempre os <a href="#links" class="link">sites oficiais</a> antes de voar. Perto de aeroportos e áreas sensíveis o voo tem restrição extra.</p>
+
+          <ol class="grade grade--3 regras">
+            <li class="card card--regra"><h3 class="card__titulo">Cadastro na ANAC</h3><p>Drones acima de 250 g precisam de cadastro gratuito no SISANT, válido por 24 meses, com a identificação colada no equipamento.</p></li>
+            <li class="card card--regra"><h3 class="card__titulo">Autorização no SARPAS</h3><p>Desde julho de 2026 (ICA 100-40 do DECEA), todo voo precisa de autorização no SARPAS, inclusive com drones de até 250 g.</p></li>
+            <li class="card card--regra"><h3 class="card__titulo">Até 120 m de altura</h3><p>Voo recreativo vai até 120 metros (400 pés) acima do solo, sempre com o drone à vista.</p></li>
+            <li class="card card--regra"><h3 class="card__titulo">Distância de pessoas</h3><p>Pelo menos 30 m na horizontal de quem não está participando do voo, e nunca passar sobre aglomerações.</p></li>
+            <li class="card card--regra"><h3 class="card__titulo">Exame de piloto</h3><p>Com o novo RBAC nº 100 da ANAC (2026), quem pilota drones acima de 250 g precisa ser aprovado em um exame teórico.</p></li>
+            <li class="card card--regra"><h3 class="card__titulo">Equipamento homologado</h3><p>O drone e o controle precisam ser homologados pela ANATEL, porque usam radiofrequência.</p></li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- LINKS ÚTEIS -->
+      <section class="secao secao--alt" id="links" aria-labelledby="links-titulo">
+        <div class="container">
+          <p class="altitude">PRÉ-VOO · links úteis</p>
+          <h2 id="links-titulo" class="secao__titulo">Sites que eu deixo nos favoritos</h2>
+          <p class="secao__intro">Cadastro, autorização e homologação: tudo o que precisa estar em dia antes de tirar o drone do chão.</p>
+          <ul class="grade grade--4">
+            <li><a href="https://www.gov.br/anac/pt-br/assuntos/drones" class="card card--link" target="_blank" rel="noopener"><span class="tag">ANAC</span><h3 class="card__titulo">Drones na ANAC</h3><p>Página oficial com regras, perguntas frequentes e novidades do RBAC nº 100.</p><span class="card--link__seta" aria-hidden="true">↗</span></a></li>
+            <li><a href="https://www.gov.br/pt-br/servicos/cadastrar-drone-basico" class="card card--link" target="_blank" rel="noopener"><span class="tag">Tutorial</span><h3 class="card__titulo">Como cadastrar seu drone</h3><p>Passo a passo do gov.br para o cadastro básico no SISANT, gratuito.</p><span class="card--link__seta" aria-hidden="true">↗</span></a></li>
+            <li><a href="http://santosdumont.anac.gov.br/menu/f?p=133" class="card card--link" target="_blank" rel="noopener"><span class="tag">ANAC</span><h3 class="card__titulo">SISANT</h3><p>Sistema da ANAC onde fica o cadastro e a renovação dos seus drones.</p><span class="card--link__seta" aria-hidden="true">↗</span></a></li>
+            <li><a href="https://www.decea.mil.br/drone/" class="card card--link" target="_blank" rel="noopener"><span class="tag">DECEA</span><h3 class="card__titulo">Drones no DECEA</h3><p>Regras de espaço aéreo, ICA 100-40 e orientações para voar com segurança.</p><span class="card--link__seta" aria-hidden="true">↗</span></a></li>
+            <li><a href="https://servicos.decea.mil.br/sarpas/" class="card card--link" target="_blank" rel="noopener"><span class="tag">DECEA</span><h3 class="card__titulo">SARPAS</h3><p>Sistema para cadastrar o drone e pedir a autorização de cada voo.</p><span class="card--link__seta" aria-hidden="true">↗</span></a></li>
+            <li><a href="https://www.gov.br/pt-br/servicos/solicitar-autorizacao-para-voo-de-aeronaves-remotamente-pilotadas" class="card card--link" target="_blank" rel="noopener"><span class="tag">Tutorial</span><h3 class="card__titulo">Como pedir autorização de voo</h3><p>Passo a passo do gov.br para solicitar o voo no SARPAS.</p><span class="card--link__seta" aria-hidden="true">↗</span></a></li>
+            <li><a href="https://www.gov.br/pt-br/servicos/homologar-produtos-de-telecomunicacoes" class="card card--link" target="_blank" rel="noopener"><span class="tag">ANATEL</span><h3 class="card__titulo">Homologação na ANATEL</h3><p>Como homologar o drone e o controle, que usam radiofrequência.</p><span class="card--link__seta" aria-hidden="true">↗</span></a></li>
+            <li><a href="https://www.gov.br/portos-e-aeroportos/pt-br/assuntos/noticias/2026/08/novas-regras-para-drones-reforcam-seguranca-e-orientam-pilotos-sobre-como-operar-no-brasil" class="card card--link" target="_blank" rel="noopener"><span class="tag">Notícia</span><h3 class="card__titulo">Novas regras de 2026</h3><p>Resumo oficial do RBAC nº 100: categorias, exame e distâncias.</p><span class="card--link__seta" aria-hidden="true">↗</span></a></li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- CONTATO -->
+      <section class="secao contato" id="contato" aria-labelledby="contato-titulo">
+        <div class="container contato__inner">
+          <p class="altitude">RTH · retornando para casa</p>
+          <h2 id="contato-titulo" class="secao__titulo">Bora trocar uma ideia sobre voo?</h2>
+          <p class="secao__intro">Dicas de lugar, de take ou de edição são sempre bem-vindas.</p>
+          <div class="hero__botoes contato__botoes">
+            <a href="https://www.linkedin.com/in/dierlissonjustiniano/" class="btn" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="https://github.com/dierlisson" class="btn btn--contorno" target="_blank" rel="noopener">GitHub</a>
+            <a href="https://www.dsjdev.com.br/" class="btn btn--contorno" target="_blank" rel="noopener">Site</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container footer__inner">
+        <a href="#inicio" class="logo logo--pequeno"><span>ALTI<b>TUDE</b></span></a>
+        <nav aria-label="Rodapé">
+          <ul class="footer__links">
+            <li><a href="#hobby">O hobby</a></li>
+            <li><a href="#takes">Takes</a></li>
+            <li><a href="#galeria">Galeria</a></li>
+            <li><a href="#voo-seguro">Voo seguro</a></li>
+            <li><a href="#links">Links úteis</a></li>
+          </ul>
+        </nav>
+        <p class="footer__credito">Desafio 15 da Formação Web Full Stack (Escola Nova Era Tech) · por Dierlisson Justiniano</p>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
