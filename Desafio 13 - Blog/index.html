@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Diário de Bordo Dev: blog estático de estudos em desenvolvimento web.">
+  <title>Diário de Bordo Dev — Blog</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <input type="checkbox" id="tema" class="tema-toggle" aria-label="Alternar tema escuro">
+
+  <header class="topo">
+    <div class="topo-conteudo">
+      <a href="#inicio" class="marca">&lt;/&gt; Diário de Bordo Dev</a>
+      <nav aria-label="Navegação principal">
+        <ul class="menu">
+          <li><a href="#inicio">Início</a></li>
+          <li><a href="#posts">Posts</a></li>
+          <li><a href="#categorias">Categorias</a></li>
+          <li><a href="#sobre">Sobre</a></li>
+        </ul>
+      </nav>
+      <label for="tema" class="botao-tema" title="Alternar tema claro/escuro">◐ Tema</label>
+    </div>
+  </header>
+
+  <section class="banner" id="inicio">
+    <h1>Diário de Bordo Dev</h1>
+    <p>Anotações de quem está aprendendo desenvolvimento web na prática: HTML, CSS, Git e tudo o que aparece pelo caminho.</p>
+    <form class="busca" role="search" onsubmit="return false">
+      <label for="q" class="so-leitor">Buscar no blog</label>
+      <input type="search" id="q" placeholder="Buscar posts (visual)">
+      <button type="button">Buscar</button>
+    </form>
+  </section>
+
+  <div class="layout">
+    <main id="posts" class="posts">
+      <h2 class="titulo-secao">Posts recentes</h2>
+
+      <article class="post destaque">
+        <div class="capa c1" aria-hidden="true">CSS</div>
+        <div class="post-corpo">
+          <p class="meta"><span class="selo">CSS</span> <time datetime="2026-12-10">10 de dezembro de 2026</time> · 6 min de leitura</p>
+          <h3><a href="#">Flexbox ou Grid? Como eu decido na hora de montar o layout</a></h3>
+          <p>Depois de alguns desafios, percebi que a pergunta não é qual dos dois é melhor, e sim qual deles combina com o desenho que tenho em mãos. Quando o conteúdo corre em uma linha só, como uma navbar ou uma fileira de botões, o Flexbox resolve com poucas linhas. Quando preciso de linhas e colunas ao mesmo tempo, como a tela de um chat ou uma galeria, o Grid deixa tudo mais previsível.</p>
+          <a href="#" class="leia-mais">Continuar lendo →</a>
+        </div>
+      </article>
+
+      <article class="post">
+        <div class="capa c2" aria-hidden="true">Git</div>
+        <div class="post-corpo">
+          <p class="meta"><span class="selo">Git</span> <time datetime="2026-12-07">7 de dezembro de 2026</time> · 4 min de leitura</p>
+          <h3><a href="#">Commits pequenos e mensagens claras: o hábito que mudou meu repositório</a></h3>
+          <p>Um commit por entrega, com uma mensagem que diga o que mudou, facilita voltar atrás quando algo quebra e deixa o histórico legível para qualquer pessoa que abrir o projeto. Neste post conto como passei a revisar o que entra antes de dar o <em>add</em>.</p>
+          <a href="#" class="leia-mais">Continuar lendo →</a>
+        </div>
+      </article>
+
+      <article class="post">
+        <div class="capa c3" aria-hidden="true">A11y</div>
+        <div class="post-corpo">
+          <p class="meta"><span class="selo">Acessibilidade</span> <time datetime="2026-12-03">3 de dezembro de 2026</time> · 5 min de leitura</p>
+          <h3><a href="#">Cinco ajustes simples para deixar uma página mais acessível</a></h3>
+          <p>Texto alternativo nas imagens, contraste suficiente, rótulos nos campos, foco visível no teclado e títulos em ordem lógica. Nenhum deles exige ferramenta especial, só atenção durante a escrita do HTML e do CSS.</p>
+          <a href="#" class="leia-mais">Continuar lendo →</a>
+        </div>
+      </article>
+
+      <article class="post">
+        <div class="capa c4" aria-hidden="true">Rotina</div>
+        <div class="post-corpo">
+          <p class="meta"><span class="selo">Estudos</span> <time datetime="2026-11-28">28 de novembro de 2026</time> · 3 min de leitura</p>
+          <h3><a href="#">Como organizo a semana de estudos sem me perder nos tutoriais</a></h3>
+          <p>Escolho um tema por vez, faço um mini projeto antes de assistir a mais um vídeo e deixo sempre uma tarde livre para revisar o que ficou mal explicado. Assim o conhecimento vira prática e não só uma lista de abas abertas.</p>
+          <a href="#" class="leia-mais">Continuar lendo →</a>
+        </div>
+      </article>
+
+      <article class="post">
+        <div class="capa c5" aria-hidden="true">Mobile</div>
+        <div class="post-corpo">
+          <p class="meta"><span class="selo">Carreira</span> <time datetime="2026-11-20">20 de novembro de 2026</time> · 5 min de leitura</p>
+          <h3><a href="#">Do Android para a web: o que se aproveita e o que muda</a></h3>
+          <p>Quem já construiu telas para celular entende bem de hierarquia visual, estados de componentes e responsividade. Na web, o desafio é aprender a deixar o navegador cuidar de boa parte do trabalho e escrever menos código para o mesmo resultado.</p>
+          <a href="#" class="leia-mais">Continuar lendo →</a>
+        </div>
+      </article>
+
+      <nav class="paginacao" aria-label="Paginação">
+        <a href="#" aria-current="page">1</a>
+        <a href="#">2</a>
+        <a href="#">3</a>
+        <a href="#">Próxima →</a>
+      </nav>
+    </main>
+
+    <aside class="lateral">
+      <section class="caixa" id="sobre">
+        <h2>Sobre o autor</h2>
+        <div class="autor">
+          <img src="img/perfil.png" alt="Foto de perfil do autor" width="72" height="72">
+          <p><strong>Dierlisson Justiniano</strong><br>Desenvolvedor Android em transição para o Full Stack.</p>
+        </div>
+        <p>Escrevo aqui o que aprendo na Formação Web Full Stack da Escola Nova Era Tech.</p>
+      </section>
+
+      <section class="caixa" id="categorias">
+        <h2>Categorias</h2>
+        <ul class="lista-cat">
+          <li><a href="#">CSS <span>12</span></a></li>
+          <li><a href="#">HTML <span>9</span></a></li>
+          <li><a href="#">Git <span>5</span></a></li>
+          <li><a href="#">Acessibilidade <span>4</span></a></li>
+          <li><a href="#">Estudos <span>7</span></a></li>
+          <li><a href="#">Carreira <span>3</span></a></li>
+        </ul>
+      </section>
+
+      <section class="caixa">
+        <h2>Mais lidos</h2>
+        <ol class="lista-top">
+          <li><a href="#">Flexbox ou Grid?</a></li>
+          <li><a href="#">Cinco ajustes de acessibilidade</a></li>
+          <li><a href="#">Commits pequenos e claros</a></li>
+        </ol>
+      </section>
+
+      <section class="caixa">
+        <h2>Tags</h2>
+        <p class="tags">
+          <a href="#">#layout</a> <a href="#">#flexbox</a> <a href="#">#grid</a> <a href="#">#git</a> <a href="#">#a11y</a> <a href="#">#estudos</a> <a href="#">#android</a>
+        </p>
+      </section>
+    </aside>
+  </div>
+
+  <footer class="rodape">
+    <div class="rodape-conteudo">
+      <p>© 2026 Diário de Bordo Dev. Projeto de estudo da Formação Web Full Stack — Escola Nova Era Tech.</p>
+      <ul>
+        <li><a href="https://github.com/dierlisson">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/dierlissonjustiniano/">LinkedIn</a></li>
+        <li><a href="https://www.dsjdev.com.br/">Site</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>
